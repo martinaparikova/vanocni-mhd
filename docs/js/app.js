@@ -283,9 +283,7 @@ function bind() {
   els.clearBtn.addEventListener("click", () => {
     state.vehicleType = null;
     state.selectedLines.clear();
-    state.selectedDate = state.data.dates.includes(todayIso())
-      ? todayIso()
-      : state.data.dates[0] || null;
+    state.selectedDate = null;
     setLinePanel(false);
     refresh();
   });
@@ -299,8 +297,7 @@ function applyUrlParams() {
   if (type && VEHICLE_TYPES.some((t) => t.id === type)) state.vehicleType = type;
   if (line) state.selectedLines.add(line);
   if (date && state.data.dates.includes(date)) state.selectedDate = date;
-  else if (state.data.dates.includes(todayIso())) state.selectedDate = todayIso();
-  else state.selectedDate = state.data.dates[0] || null;
+  else state.selectedDate = null;
 }
 
 async function init() {

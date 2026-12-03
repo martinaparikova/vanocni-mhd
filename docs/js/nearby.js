@@ -32,7 +32,8 @@ const els = {
   placeInput: document.querySelector("#place-input"),
   placeSuggest: document.querySelector("#place-suggest"),
   geoBtn: document.querySelector("#geo-btn"),
-  timeInput: document.querySelector("#time-input"),
+  hourInput: document.querySelector("#hour-input"),
+  minuteInput: document.querySelector("#minute-input"),
   radiusInput: document.querySelector("#radius-input"),
   calendar: document.querySelector("#calendar"),
   list: document.querySelector("#nearby-list"),
@@ -105,6 +106,28 @@ function haversineM(lat1, lon1, lat2, lon2) {
     Math.sin(dLat / 2) ** 2 +
     Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
   return 2 * EARTH_M * Math.asin(Math.sqrt(a));
+}
+
+function pad2(n) {
+  return String(n).padStart(2, "0");
+}
+
+function readTimeInputs() {
+  const h = Number(els.hourInput?.value);
+  const m = Number(els.minuteInput?.value);
+  if (!Number.isFinite(h) || !Number.isFinite(m)) return "17:00";
+  return `${pad2(h)}:${pad2(m)}`;
+}
+
+function writeTimeInputs(hhmm) {
+  const match = /^(\d{1,2}):(\d{2})$/.exec(hhmm || "");
+  if (!match || !els.hourInput || !els.minuteInput) return;
+  const h = Math.min(23, Math.max(0, Number(match[1])));
+  let m = Math.min(59, Math.max(0, Number(match[2])));
+  m = Math.round(m / 5) * 5;
+  if (m === 60) m = 55;
+  els.hourInput.value = String(h);
+  els.minuteInput.value = String(m);
 }
 
 function serviceMinute(hhmm) {
@@ -409,9 +432,6 @@ function renderList(results) {
       const schedule = entry.schedule_pdf
         ? `<a href="${entry.schedule_pdf}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Jízdní řád</a>`
         : "";
-      const detail = entry.line
-        ? `<a href="./index.html?date=${entry.date}&line=${encodeURIComponent(entry.line)}" onclick="event.stopPropagation()">Detail</a>`
-        : "";
       const when = departures?.length
         ? `odjezdy ${departures.join(", ")}`
         : `kolem ${state.time} (čas v PDF nejasný)`;
@@ -426,10 +446,7 @@ function renderList(results) {
             <p class="dist-line">${formatDistance(dist)} · ${where}</p>
             <p class="dist-line times-line">${when}</p>
           </div>
-          <div class="entry-actions">
-            ${schedule}
-            ${detail}
-          </div>
+          ${schedule ? `<div class="entry-actions">${schedule}</div>` : ""}
         </article>
       `;
     })
@@ -440,7 +457,7 @@ async function runSearch() {
   try {
     els.searchBtn.disabled = true;
     els.status.textContent = "Hledám…";
-    state.time = els.timeInput.value || "17:00";
+    state.time = readTimeInputs();
     state.radiusM = Number(els.radiusInput.value) || 800;
     await resolvePlaceFromInput();
     updateUserPin();
@@ -567,7 +584,7 @@ function pickInitial() {
   else state.selectedDate = state.data.dates[0];
   if (time) {
     state.time = time;
-    els.timeInput.value = time;
+    writeTimeInputs(time);
   }
   if (radius && [...els.radiusInput.options].some((o) => o.value === radius)) {
     els.radiusInput.value = radius;

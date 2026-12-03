@@ -102,7 +102,6 @@ function renderList(entries) {
       const schedule = e.schedule_pdf
         ? `<a href="${e.schedule_pdf}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Jízdní řád</a>`
         : "";
-      const detail = `<a href="./index.html?date=${e.date}${e.line ? `&line=${encodeURIComponent(e.line)}` : ""}" onclick="event.stopPropagation()">Detail</a>`;
       return `
         <article class="entry entry-row ${active}" data-line="${e.line || ""}">
           <div class="entry-lead">
@@ -111,10 +110,7 @@ function renderList(entries) {
           <div class="entry-body">
             <h3>${lineTitleHtml(e)}</h3>
           </div>
-          <div class="entry-actions">
-            ${schedule}
-            ${detail}
-          </div>
+          ${schedule ? `<div class="entry-actions">${schedule}</div>` : ""}
         </article>
       `;
     })

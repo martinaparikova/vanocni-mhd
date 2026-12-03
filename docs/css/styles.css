@@ -9,13 +9,21 @@
   --ink: #14201c;
   --muted: #5a6b64;
   --line: #d5e0db;
-  --card: #ffffff;
-  --shadow: 0 8px 24px rgba(12, 59, 46, 0.07);
+  --card: #e8f3ed;
+  --shadow: 0 8px 24px rgba(12, 59, 46, 0.12);
   --radius: 12px;
   --font-display: "Amatic SC", "Segoe UI", sans-serif;
   --font-ui: "Outfit", "Segoe UI", sans-serif;
   --font-body: "Work Sans", "Segoe UI", sans-serif;
   --ease: 160ms ease;
+  --bg-green: #146b48;
+  --bg-green-mid: #1e7a54;
+  --bg-red: #b01f1a;
+  --bg-red-mid: #9a2218;
+  --flake-green: #3d9a72;
+  --flake-red: #d45a52;
+  --on-bg: #f4f8f5;
+  --on-bg-muted: rgba(244, 248, 245, 0.78);
 }
 
 *,
@@ -31,14 +39,65 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
+  position: relative;
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.5;
   background:
-    radial-gradient(1000px 420px at 8% -8%, rgba(180, 35, 24, 0.07), transparent 55%),
-    radial-gradient(800px 380px at 100% 0%, rgba(26, 92, 69, 0.1), transparent 50%),
-    linear-gradient(180deg, #f3f7f5 0%, var(--snow) 45%, #f7faf8 100%);
+    radial-gradient(720px 480px at 0% 0%, rgba(176, 31, 26, 0.72), transparent 55%),
+    radial-gradient(820px 520px at 100% -5%, rgba(20, 107, 72, 0.78), transparent 52%),
+    radial-gradient(700px 460px at 85% 70%, rgba(176, 31, 26, 0.55), transparent 55%),
+    radial-gradient(640px 420px at 15% 95%, rgba(30, 122, 84, 0.5), transparent 50%),
+    linear-gradient(125deg, var(--bg-green) 0%, var(--bg-green-mid) 32%, var(--bg-red-mid) 62%, var(--bg-red) 100%);
+  background-attachment: fixed;
+}
+
+/* Soft snowflakes — a few shades lighter than the red/green wash */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%233d9a72' stroke-width='1.1' opacity='0.55'%3E%3Cpath d='M40 28v22M29 39h22M32.5 31.5l15 15M32.5 46.5l15-15'/%3E%3C/g%3E%3Cg fill='none' stroke='%23d45a52' stroke-width='1.1' opacity='0.5'%3E%3Cpath d='M128 72v26M115 85h26M119 76.5l18 18M119 93.5l18-18'/%3E%3C/g%3E%3Cg fill='none' stroke='%2348a87d' stroke-width='0.9' opacity='0.42'%3E%3Cpath d='M86 138v16M78 146h16M81 141l10 10M81 151l10-10'/%3E%3C/g%3E%3Cg fill='none' stroke='%23db6b64' stroke-width='0.9' opacity='0.4'%3E%3Cpath d='M158 28v14M151 35h14M153.5 30.5l9 9M153.5 39.5l9-9'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cg fill='none' stroke='%2352b388' stroke-width='1' opacity='0.38'%3E%3Cpath d='M52 168v20M42 178h20M45.5 171.5l13 13M45.5 184.5l13-13'/%3E%3C/g%3E%3Cg fill='none' stroke='%23e07a73' stroke-width='1' opacity='0.36'%3E%3Cpath d='M198 48v22M187 59h22M191 52l14 14M191 66l14-14'/%3E%3C/g%3E%3Cg fill='none' stroke='%233d9a72' stroke-width='0.85' opacity='0.32'%3E%3Cpath d='M210 196v12M204 202h12M206 198l8 8M206 206l8-8'/%3E%3C/g%3E%3Ccircle cx='24' cy='42' r='1.4' fill='%2348a87d' opacity='0.45'/%3E%3Ccircle cx='148' cy='210' r='1.2' fill='%23d45a52' opacity='0.4'/%3E%3Ccircle cx='92' cy='28' r='1' fill='%23db6b64' opacity='0.35'/%3E%3C/svg%3E");
+  background-size: 180px 180px, 260px 260px;
+  background-position: 0 0, 60px 90px;
+  animation: flake-drift 48s linear infinite;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cg fill='none' stroke='%2348a87d' stroke-width='1' opacity='0.34'%3E%3Cpath d='M70 90v18M61 99h18M64.5 93.5l11 11M64.5 104.5l11-11'/%3E%3C/g%3E%3Cg fill='none' stroke='%23d45a52' stroke-width='1' opacity='0.32'%3E%3Cpath d='M250 220v20M240 230h20M243.5 223.5l13 13M243.5 236.5l13-13'/%3E%3C/g%3E%3Ccircle cx='180' cy='60' r='1.3' fill='%2352b388' opacity='0.4'/%3E%3Ccircle cx='40' cy='250' r='1.1' fill='%23e07a73' opacity='0.38'/%3E%3Ccircle cx='280' cy='140' r='1' fill='%233d9a72' opacity='0.35'/%3E%3C/svg%3E");
+  background-size: 320px 320px;
+  background-position: 120px 40px;
+  opacity: 0.85;
+  animation: flake-drift-alt 64s linear infinite;
+}
+
+@keyframes flake-drift {
+  from {
+    background-position: 0 0, 60px 90px;
+  }
+  to {
+    background-position: 0 180px, 60px 350px;
+  }
+}
+
+@keyframes flake-drift-alt {
+  from {
+    background-position: 120px 40px;
+  }
+  to {
+    background-position: 120px 360px;
+  }
 }
 
 a {
@@ -52,6 +111,8 @@ a:hover {
 }
 
 .shell {
+  position: relative;
+  z-index: 1;
   width: min(1120px, calc(100% - 1.5rem));
   margin: 0 auto;
 }
@@ -82,16 +143,17 @@ a:hover {
   font-weight: 700;
   letter-spacing: 0.03em;
   line-height: 1;
-  color: var(--green-deep);
+  color: var(--on-bg);
+  text-shadow: 0 1px 10px rgba(10, 40, 28, 0.25);
 }
 
 .brand-mark span {
-  color: var(--red);
+  color: #ffd2ce;
 }
 
 .brand-sub {
   font-size: 0.8rem;
-  color: var(--muted);
+  color: var(--on-bg-muted);
   font-weight: 500;
 }
 
@@ -103,20 +165,20 @@ a:hover {
 
 .nav a {
   text-decoration: none;
-  color: var(--green-deep);
+  color: var(--on-bg);
   font-weight: 600;
   font-size: 0.92rem;
   padding: 0.5rem 0.85rem;
   border-radius: 999px;
   border: 1px solid transparent;
-  transition: background var(--ease), border-color var(--ease);
+  transition: background var(--ease), border-color var(--ease), color var(--ease);
 }
 
 .nav a:hover,
 .nav a[aria-current="page"] {
-  background: var(--green-soft);
-  border-color: #c5ddd3;
-  color: var(--green-deep);
+  background: rgba(244, 248, 245, 0.18);
+  border-color: rgba(244, 248, 245, 0.35);
+  color: #fff;
 }
 
 .hero {
@@ -134,15 +196,16 @@ a:hover {
   font-size: clamp(2.4rem, 5.8vw, 3.5rem);
   line-height: 1.05;
   letter-spacing: 0.02em;
-  color: var(--green-deep);
+  color: var(--on-bg);
   max-width: 16ch;
   text-wrap: balance;
+  text-shadow: 0 2px 16px rgba(10, 40, 28, 0.28);
 }
 
 .hero p {
   margin: 0.65rem 0 0;
   max-width: 40rem;
-  color: var(--muted);
+  color: var(--on-bg-muted);
   font-size: 0.98rem;
 }
 
@@ -338,7 +401,6 @@ label:not(.multi-option) {
 }
 
 input[type="search"],
-input[type="time"],
 select {
   width: 100%;
   border: 1px solid #c9d7d0;
@@ -350,7 +412,6 @@ select {
 }
 
 input[type="search"]:focus,
-input[type="time"]:focus,
 select:focus,
 button:focus-visible,
 .day-row:focus-visible,
@@ -394,8 +455,13 @@ button:focus-visible,
   flex-wrap: wrap;
   gap: 0.45rem 0.85rem;
   margin: 0.25rem 0 0.85rem;
-  color: var(--muted);
+  color: var(--on-bg-muted);
   font-size: 0.88rem;
+}
+
+.panel .meta-row,
+.panel .status-line {
+  color: var(--muted);
 }
 
 .status-line {
@@ -466,7 +532,7 @@ a.pill.red:hover {
 .days-panel {
   border: 1px solid var(--line);
   border-radius: 10px;
-  background: #fbfdfc;
+  background: #f3faf6;
   padding: 0.7rem;
 }
 
@@ -565,14 +631,14 @@ a.pill.red:hover {
   padding: 0.7rem 0.8rem;
   border: 1px solid var(--line);
   border-radius: 10px;
-  background: #fff;
+  background: #f7fbf9;
   animation: rise 0.28s ease both;
 }
 
 .entry-compact,
 .entry-row {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   gap: 0.35rem 0.55rem;
   padding: 0.42rem 0.55rem;
@@ -590,15 +656,6 @@ a.pill.red:hover {
 .entry-compact p,
 .entry-row p {
   display: none;
-}
-
-@media (max-width: 620px) {
-  .entry-compact .entry-actions,
-  .entry-row .entry-actions {
-    flex: 1 1 100%;
-    justify-content: flex-start;
-    padding-left: calc(1.55rem + 0.55rem);
-  }
 }
 
 @keyframes rise {
@@ -769,13 +826,21 @@ a.pill.red:hover {
 .footer {
   margin: 1.75rem 0 1.25rem;
   padding-top: 0.9rem;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
+  border-top: 1px solid rgba(244, 248, 245, 0.28);
+  color: var(--on-bg-muted);
   font-size: 0.84rem;
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem 1rem;
   justify-content: space-between;
+}
+
+.footer a {
+  color: #ffd2ce;
+}
+
+.footer a:hover {
+  color: #fff;
 }
 
 /* Map */
@@ -817,6 +882,11 @@ a.pill.red:hover {
 
 .map-list .entry {
   cursor: pointer;
+  flex-wrap: nowrap;
+}
+
+.map-list .entry-actions {
+  flex-shrink: 0;
 }
 
 .map-list .entry.active {
@@ -849,13 +919,41 @@ a.pill.red:hover {
   align-items: stretch;
 }
 
+.time-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: flex-end;
+  gap: 0.4rem;
+  width: 100%;
+}
+
+.time-row .time-field {
+  flex: 1 1 0;
+  min-width: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.time-row .time-field select {
+  width: 100%;
+  min-width: 0;
+}
+
+.time-sep {
+  flex: 0 0 auto;
+  padding-bottom: 0.7rem;
+  font-weight: 700;
+  color: var(--green-deep);
+  line-height: 1;
+}
+
 .btn-icon {
   min-width: 3.2rem;
   padding-inline: 0.7rem;
 }
 
 .suggest {
-  display: grid;
   gap: 0.15rem;
   margin-top: 0.35rem;
   border: 1px solid var(--line);
@@ -865,6 +963,14 @@ a.pill.red:hover {
   padding: 0.35rem;
   max-height: 220px;
   overflow: auto;
+}
+
+.suggest:not([hidden]) {
+  display: grid;
+}
+
+.suggest[hidden] {
+  display: none;
 }
 
 .suggest-item {
@@ -1099,6 +1205,10 @@ a.pill.red:hover {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  body::before,
+  body::after {
+    animation: none;
   }
   .entry,
   .seg,
