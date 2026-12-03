@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vánoční MHD Praha</title>
+    <meta
+      name="description"
+      content="Kde dnes jezdí vánoční tramvaje a autobusy DPP. Filtr podle linky a přehled jízdních řádů."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Outfit:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark">Vánoční <span>MHD</span></span>
+          <span class="brand-sub">Praha · flotila DPP</span>
+        </a>
+        <nav class="nav" aria-label="Hlavní">
+          <a href="./index.html" aria-current="page">Jízdní řády</a>
+          <a href="./map.html">Mapa</a>
+          <a href="./nearby.html">Poblíž</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <h1>Je na tvé lince vánoční vůz?</h1>
+        <p>
+          Nejdřív zvol dopravní prostředek a linku — uvidíš dny, kdy vůz jezdí,
+          a oficiální jízdní řád z DPP.
+        </p>
+      </section>
+
+      <div class="meta-row" id="meta"></div>
+
+      <section class="panel" aria-label="Filtry a výsledky">
+        <div class="filters filters-schedule">
+          <div class="filter-block filter-block-full">
+            <span class="filter-label" id="type-label">Dopravní prostředek</span>
+            <div
+              class="type-seg"
+              id="type-filter"
+              role="group"
+              aria-labelledby="type-label"
+            ></div>
+          </div>
+
+          <div class="filter-inline">
+            <div class="filter-block">
+              <span class="filter-label" id="line-label">Linka</span>
+              <div class="multi" id="line-multi">
+                <button
+                  type="button"
+                  class="multi-toggle"
+                  id="line-toggle"
+                  aria-expanded="false"
+                  aria-controls="line-panel"
+                  aria-haspopup="listbox"
+                >
+                  <span id="line-toggle-text">Všechny linky</span>
+                  <span class="multi-caret" aria-hidden="true"></span>
+                </button>
+                <div class="multi-panel" id="line-panel" hidden>
+                  <div class="multi-actions">
+                    <button type="button" class="linkish" id="line-all">Vše</button>
+                    <button type="button" class="linkish" id="line-none">Nic</button>
+                  </div>
+                  <div class="multi-options" id="line-options"></div>
+                </div>
+              </div>
+            </div>
+            <button class="btn secondary btn-clear" type="button" id="clear-filters">
+              Zrušit filtry
+            </button>
+          </div>
+
+          <div class="filter-block filter-block-full">
+            <span class="filter-label">Den</span>
+            <div class="cal" id="calendar" aria-label="Výběr dne"></div>
+          </div>
+        </div>
+
+        <p class="meta-row status-line" id="status"></p>
+        <div class="results" id="results"></div>
+      </section>
+
+      <footer class="footer">
+        <span>
+          Data:
+          <a href="https://www.dpp.cz/vanoce" target="_blank" rel="noopener"
+            >dpp.cz/vanoce</a
+          >
+        </span>
+        <span>Neoficiální přehled · GitHub Pages</span>
+      </footer>
+    </div>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

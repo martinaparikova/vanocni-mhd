@@ -1,0 +1,151 @@
+export async function loadSchedules() {
+  const res = await fetch("./data/schedules.json", { cache: "no-cache" });
+  if (!res.ok) throw new Error("Nepodařilo se načíst jízdní řády.");
+  return res.json();
+}
+
+export async function loadRoutes() {
+  const res = await fetch("./data/routes.geojson", { cache: "no-cache" });
+  if (!res.ok) throw new Error("Nepodařilo se načíst trasy.");
+  return res.json();
+}
+
+export async function loadTimetables() {
+  const res = await fetch("./data/timetables.json", { cache: "no-cache" });
+  if (!res.ok) throw new Error("Nepodařilo se načíst časy z jízdních řádů.");
+  return res.json();
+}
+
+export const VEHICLE_TYPES = [
+  { id: "tram", label: "Tramvaj" },
+  { id: "bus", label: "Autobus" },
+  { id: "trolleybus", label: "Trolejbus" },
+  { id: "lubricator", label: "Mazací tramvaj" },
+];
+
+const TYPE_ICON_PATHS = {
+  // pantograf T + hranaté tělo
+  tram: `
+    <path d="M9 2.5h6v1.5h-2v2.2h-2V4H9z"/>
+    <path fill-rule="evenodd" d="M4.5 7h15a1.5 1.5 0 0 1 1.5 1.5v7a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 15.5v-7A1.5 1.5 0 0 1 4.5 7zm2.3 2.2h4v3.2h-4V9.2zm6.4 0h4v3.2h-4V9.2z"/>
+    <circle cx="8.2" cy="19.5" r="1.6"/>
+    <circle cx="15.8" cy="19.5" r="1.6"/>
+  `,
+  // delší zaoblený autobus
+  bus: `
+    <path fill-rule="evenodd" d="M3.5 6.2h17A2.3 2.3 0 0 1 22.8 8.5v7.2a1.9 1.9 0 0 1-1.9 1.9h-.9a2.15 2.15 0 0 1-4.2 0H8.2a2.15 2.15 0 0 1-4.2 0h-.9A1.9 1.9 0 0 1 1.2 15.7V9A2.8 2.8 0 0 1 4 6.2h-.5zm1.3 2.2h5v3.4h-5V8.4zm6.2 0h4v3.4h-4V8.4zm5.2 0h4.3v3.4H16.2V8.4z"/>
+  `,
+  // autobus + tyče
+  trolleybus: `
+    <path d="M7 2.2 9.4 7.2h1.8L8.7 2.2z"/>
+    <path d="M17 2.2 14.6 7.2h-1.8l2.5-5z"/>
+    <path fill-rule="evenodd" d="M3.5 7.5h17A2.1 2.1 0 0 1 22.6 9.6v6.5a1.8 1.8 0 0 1-1.8 1.8h-.9a2.1 2.1 0 0 1-4.1 0H8.2a2.1 2.1 0 0 1-4.1 0h-.9A1.8 1.8 0 0 1 1.4 16.1V9.9A2.4 2.4 0 0 1 3.8 7.5h-.3zm1.3 2h4.8v3.1H4.8V9.5zm6 0h3.7v3.1h-3.7V9.5zm4.9 0h4.3v3.1h-4.3V9.5z"/>
+  `,
+  // tramvaj + kapka
+  lubricator: `
+    <path d="M9 4.2h6v1.4h-2v1.9h-2V5.6H9z"/>
+    <path fill-rule="evenodd" d="M4.5 8.2h15a1.4 1.4 0 0 1 1.4 1.4v6.4a1.4 1.4 0 0 1-1.4 1.4h-15a1.4 1.4 0 0 1-1.4-1.4V9.6A1.4 1.4 0 0 1 4.5 8.2zm2.3 2h4v2.9h-4v-2.9zm6.4 0h4v2.9h-4v-2.9z"/>
+    <circle cx="8.2" cy="19.6" r="1.5"/>
+    <circle cx="15.8" cy="19.6" r="1.5"/>
+    <path d="M19.3 2.3c0 1.6-2.4 3.6-2.4 3.6S14.5 3.9 14.5 2.3a2.4 2.4 0 1 1 4.8 0z"/>
+  `,
+};
+
+export function typeIcon(type, className = "type-icon") {
+  const paths = TYPE_ICON_PATHS[type] || TYPE_ICON_PATHS.tram;
+  return `<span class="${className}" aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" focusable="false">${paths}</svg></span>`;
+}
+
+export function formatDateCs(iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  const months = [
+    "ledna",
+    "února",
+    "března",
+    "dubna",
+    "května",
+    "června",
+    "července",
+    "srpna",
+    "září",
+    "října",
+    "listopadu",
+    "prosince",
+  ];
+  return `${d}. ${months[m - 1]} ${y}`;
+}
+
+export function shortWeekday(name) {
+  return (name || "").slice(0, 2);
+}
+
+export function todayIso() {
+  const n = new Date();
+  const y = n.getFullYear();
+  const m = String(n.getMonth() + 1).padStart(2, "0");
+  const d = String(n.getDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
+}
+
+export function vehicleLabel(entry) {
+  return entry.vehicle || "Vánoční vůz";
+}
+
+export function typeClass(type) {
+  if (type === "bus") return "bus";
+  if (type === "trolleybus") return "trolleybus";
+  if (type === "lubricator") return "lubricator";
+  return "tram";
+}
+
+export function lineDisplay(entry) {
+  if (entry.vehicle_type === "lubricator" || !entry.line) return "M";
+  return String(entry.line);
+}
+
+export function shortSpec(entry) {
+  const v = entry.vehicle || "";
+  if (entry.vehicle_type === "lubricator" || /mazací/i.test(v)) return "Mazací";
+  if (/15T/i.test(v)) return "15T";
+  if (/14T/i.test(v)) return "14T";
+  if (/\bT3\b/i.test(v)) return "T3";
+  if (/\bK2\b/i.test(v)) return "K2";
+  if (/NB\s*18/i.test(v)) return "NB 18";
+  if (/NB\s*12/i.test(v)) return "NB 12";
+  if (/24M/i.test(v)) return "24M";
+  if (/historick/i.test(v)) return "Historická";
+  return v.split("(")[0].trim() || "Vůz";
+}
+
+export function lineTitleParts(entry) {
+  const line = lineDisplay(entry);
+  const spec = shortSpec(entry);
+  if (entry.vehicle_type === "lubricator" || !entry.line) {
+    return { primary: spec, spec: "" };
+  }
+  return {
+    primary: entry.order ? `${line}/${entry.order}` : line,
+    spec,
+  };
+}
+
+export function lineTitle(entry) {
+  const { primary, spec } = lineTitleParts(entry);
+  return spec ? `${primary} · ${spec}` : primary;
+}
+
+export function lineTitleHtml(entry) {
+  const { primary, spec } = lineTitleParts(entry);
+  if (!spec) return `<span class="line-primary">${primary}</span>`;
+  return `<span class="line-primary">${primary}</span><span class="line-spec"> · ${spec}</span>`;
+}
+
+export function parseIso(iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(y, m - 1, d);
+}
+
+export function monthLabel(isoOrDate) {
+  const d = typeof isoOrDate === "string" ? parseIso(isoOrDate) : isoOrDate;
+  return d.toLocaleDateString("cs-CZ", { month: "long", year: "numeric" });
+}

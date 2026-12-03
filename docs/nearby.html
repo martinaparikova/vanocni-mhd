@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Poblíž mě · Vánoční MHD</title>
+    <meta
+      name="description"
+      content="Zadej místo, den a čas — zjisti, jestli poblíž pojede vánoční vůz DPP."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Outfit:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="shell shell-wide">
+      <header class="topbar">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark">Vánoční <span>MHD</span></span>
+          <span class="brand-sub">Praha · flotila DPP</span>
+        </a>
+        <nav class="nav" aria-label="Hlavní">
+          <a href="./index.html">Jízdní řády</a>
+          <a href="./map.html">Mapa</a>
+          <a href="./nearby.html" aria-current="page">Poblíž</a>
+        </nav>
+      </header>
+
+      <section class="hero hero-compact">
+        <h1>Pojede to kolem tebe?</h1>
+        <p>
+          Zadej místo, den a čas. Ukážeme vánoční vozy poblíž a nejbližší
+          odjezdy ze zastávky (časy vytěžené z PDF jízdních řádů DPP).
+        </p>
+      </section>
+
+      <div class="map-layout nearby-layout">
+        <aside class="map-side panel">
+          <form class="nearby-form" id="nearby-form">
+            <div class="filter-block">
+              <label for="place-input">Kde budeš?</label>
+              <div class="place-row">
+                <input
+                  type="search"
+                  id="place-input"
+                  name="place"
+                  placeholder="např. Anděl, Václavské náměstí…"
+                  autocomplete="street-address"
+                  required
+                />
+                <button
+                  type="button"
+                  class="btn secondary btn-icon"
+                  id="geo-btn"
+                  title="Použít mou polohu"
+                  aria-label="Použít mou polohu"
+                >
+                  GPS
+                </button>
+              </div>
+              <div class="suggest" id="place-suggest" hidden></div>
+            </div>
+
+            <div class="nearby-grid">
+              <div class="filter-block">
+                <span class="filter-label" id="day-label">Den</span>
+                <div class="cal" id="calendar" aria-labelledby="day-label"></div>
+              </div>
+              <div class="filter-block">
+                <label for="time-input">V kolik?</label>
+                <input type="time" id="time-input" name="time" value="17:00" />
+              </div>
+            </div>
+
+            <div class="filter-block">
+              <label for="radius-input">Jak daleko?</label>
+              <select id="radius-input" name="radius">
+                <option value="400">do 400 m</option>
+                <option value="800" selected>do 800 m</option>
+                <option value="1500">do 1,5 km</option>
+                <option value="3000">do 3 km</option>
+              </select>
+            </div>
+
+            <button class="btn" type="submit" id="search-btn">Hledat vozy</button>
+            <p class="hint" id="hint">
+              Tip: místo můžeš vybrat i kliknutím do mapy.
+            </p>
+          </form>
+
+          <p class="meta-row status-line" id="status"></p>
+          <div class="map-list" id="nearby-list"></div>
+        </aside>
+        <div id="map" role="application" aria-label="Mapa okolí"></div>
+      </div>
+
+      <footer class="footer">
+        <div class="footer-sources" aria-label="Zdroje dat">
+          <a
+            class="pill"
+            href="https://pid.cz/o-systemu/opendata/"
+            target="_blank"
+            rel="noopener"
+            >PID GTFS</a
+          >
+          <a
+            class="pill red"
+            href="https://www.dpp.cz/vanoce"
+            target="_blank"
+            rel="noopener"
+            >DPP flotila</a
+          >
+        </div>
+        <span>Časy z PDF mohou mít drobné nepřesnosti · platí oficiální jízdní řád DPP</span>
+      </footer>
+    </div>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script type="module" src="./js/nearby.js"></script>
+  </body>
+</html>
