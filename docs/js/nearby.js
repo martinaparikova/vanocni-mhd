@@ -51,7 +51,7 @@ let radiusCircle = null;
 
 const map = L.map("map", { scrollWheelZoom: true }).setView(
   [PRAHA.lat, PRAHA.lon],
-  12,
+  13,
 );
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -419,7 +419,7 @@ function drawResults(results) {
   }
 
   if (bounds.length) {
-    map.fitBounds(bounds, { padding: [36, 36], maxZoom: 14 });
+    map.fitBounds(bounds, { padding: [20, 20], maxZoom: 14 });
   }
 }
 

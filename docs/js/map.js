@@ -30,7 +30,7 @@ const els = {
 
 let calendar = null;
 
-const map = L.map("map", { scrollWheelZoom: true }).setView([50.0755, 14.4378], 12);
+const map = L.map("map", { scrollWheelZoom: true }).setView([50.0755, 14.4378], 13);
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   attribution:
@@ -101,7 +101,7 @@ function drawRoutes(entries) {
   }
 
   if (bounds.length && !state.selectedLine) {
-    map.fitBounds(bounds, { padding: [30, 30] });
+    map.fitBounds(bounds, { padding: [16, 16], maxZoom: 13 });
   }
 }
 
@@ -156,7 +156,7 @@ function focusSelected() {
   if (!line) return;
   const layer = state.layerByLine.get(line);
   if (layer) {
-    map.fitBounds(layer.getBounds(), { padding: [40, 40], maxZoom: 14 });
+    map.fitBounds(layer.getBounds(), { padding: [24, 24], maxZoom: 14 });
     layer.openPopup();
   }
   const card =
