@@ -250,7 +250,8 @@ a:hover {
   align-self: end;
 }
 
-.filter-label {
+.filter-label,
+label.filter-label {
   font-family: var(--font-display);
   font-size: 1.25rem;
   font-weight: 700;
@@ -406,7 +407,10 @@ select {
   border: 1px solid #c9d7d0;
   border-radius: 10px;
   padding: 0.62rem 0.8rem;
-  font: inherit;
+  font-family: var(--font-ui);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.25;
   color: var(--ink);
   background: #fff;
 }
@@ -603,6 +607,42 @@ a.pill.red:hover {
   margin-bottom: 1rem;
 }
 
+.type-group {
+  margin-bottom: 0.75rem;
+}
+
+.type-group:last-child {
+  margin-bottom: 0;
+}
+
+.type-group-head {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.35rem;
+}
+
+.type-group-head h3 {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  color: var(--muted, #5a6b63);
+  text-transform: none;
+}
+
+.type-group-head .type-icon {
+  width: 1rem;
+  height: 1rem;
+  font-size: 1rem;
+}
+
+.type-group-head .pill {
+  font-size: 0.68rem;
+  padding: 0.1rem 0.4rem;
+}
+
 .day-group-head {
   display: flex;
   align-items: center;
@@ -649,8 +689,15 @@ a.pill.red:hover {
 .entry-lead {
   display: inline-flex;
   align-items: center;
+  gap: 0.28rem;
   flex: 0 0 auto;
   line-height: 0;
+}
+
+.entry-lead .entry-type {
+  width: 1rem;
+  height: 1rem;
+  font-size: 1rem;
 }
 
 .entry-compact p,
@@ -905,11 +952,8 @@ a.pill.red:hover {
   gap: 0.65rem;
 }
 
-@media (min-width: 420px) {
-  .nearby-grid {
-    grid-template-columns: 1.2fr 0.8fr;
-    align-items: end;
-  }
+.nearby-grid > .filter-block {
+  min-width: 0;
 }
 
 .place-row {
@@ -930,19 +974,36 @@ a.pill.red:hover {
 
 .time-row .time-field {
   flex: 1 1 0;
-  min-width: 0;
+  min-width: 4.5rem;
   display: grid;
   gap: 0.35rem;
 }
 
+.time-row .time-field > label {
+  display: block;
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--green-deep);
+}
+
 .time-row .time-field select {
   width: 100%;
-  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0.65rem 0.75rem;
+  font-size: 1.05rem;
+  font-weight: 650;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
 }
 
 .time-sep {
   flex: 0 0 auto;
-  padding-bottom: 0.7rem;
+  align-self: flex-end;
+  height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
   font-weight: 700;
   color: var(--green-deep);
   line-height: 1;
@@ -1034,11 +1095,15 @@ a.pill.red:hover {
 /* Calendar */
 .cal {
   position: relative;
+  width: 100%;
   max-width: 100%;
+  min-width: 0;
 }
 
 .cal-summary {
   width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1052,6 +1117,19 @@ a.pill.red:hover {
   background: #fff;
   cursor: pointer;
   text-align: left;
+  overflow: hidden;
+}
+
+.cal-summary > span:first-child {
+  flex: 1 1 auto;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.cal-summary .multi-caret {
+  flex: 0 0 auto;
 }
 
 .cal-summary:hover {

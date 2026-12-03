@@ -1,14 +1,17 @@
 import { createCalendar } from "./calendar.js";
 import {
   formatDateCs,
+  groupByVehicleType,
   lineDisplay,
   lineTitle,
   lineTitleHtml,
   loadRoutes,
   loadSchedules,
   loadTimetables,
+  readUrlParams,
   todayIso,
   typeClass,
+  typeIcon,
 } from "./data.js";
 
 const PRAHA = { lat: 50.0755, lon: 14.4378 };
@@ -426,28 +429,45 @@ function renderList(results) {
     return;
   }
 
-  els.list.innerHTML = results
-    .map(({ entry, dist, stop, departures }, i) => {
-      const active = entry.line && state.selectedLine === entry.line ? "active" : "";
-      const schedule = entry.schedule_pdf
-        ? `<a href="${entry.schedule_pdf}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Jízdní řád</a>`
-        : "";
-      const when = departures?.length
-        ? `odjezdy ${departures.join(", ")}`
-        : `kolem ${state.time} (čas v PDF nejasný)`;
-      const where = stop ? stop.name : "trasa poblíž";
+  let anim = 0;
+  els.list.innerHTML = groupByVehicleType(results, (r) => r.entry)
+    .map(({ type, items }) => {
+      const rows = items
+        .map(({ entry, dist, stop, departures }) => {
+          const active =
+            entry.line && state.selectedLine === entry.line ? "active" : "";
+          const schedule = entry.schedule_pdf
+            ? `<a href="${entry.schedule_pdf}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Jízdní řád</a>`
+            : "";
+          const when = departures?.length
+            ? `odjezdy ${departures.join(", ")}`
+            : `kolem ${state.time} (čas v PDF nejasný)`;
+          const where = stop ? stop.name : "trasa poblíž";
+          const i = anim++;
+          return `
+            <article class="entry entry-row ${active}" data-line="${entry.line || ""}" style="animation-delay:${Math.min(i, 10) * 25}ms">
+              <div class="entry-lead">
+                <div class="line-badge sm ${typeClass(entry.vehicle_type)}">${lineDisplay(entry)}</div>
+              </div>
+              <div class="entry-body nearby-body">
+                <h3>${lineTitleHtml(entry)}</h3>
+                <p class="dist-line">${formatDistance(dist)} · ${where}</p>
+                <p class="dist-line times-line">${when}</p>
+              </div>
+              ${schedule ? `<div class="entry-actions">${schedule}</div>` : ""}
+            </article>
+          `;
+        })
+        .join("");
       return `
-        <article class="entry entry-row ${active}" data-line="${entry.line || ""}" style="animation-delay:${Math.min(i, 10) * 25}ms">
-          <div class="entry-lead">
-            <div class="line-badge sm ${typeClass(entry.vehicle_type)}">${lineDisplay(entry)}</div>
-          </div>
-          <div class="entry-body nearby-body">
-            <h3>${lineTitleHtml(entry)}</h3>
-            <p class="dist-line">${formatDistance(dist)} · ${where}</p>
-            <p class="dist-line times-line">${when}</p>
-          </div>
-          ${schedule ? `<div class="entry-actions">${schedule}</div>` : ""}
-        </article>
+        <section class="type-group" aria-label="${type.label}">
+          <header class="type-group-head">
+            ${typeIcon(type.id, `type-icon entry-type ${typeClass(type.id)}`)}
+            <h3>${type.label}</h3>
+            <span class="pill">${items.length}</span>
+          </header>
+          <div class="results-stack">${rows}</div>
+        </section>
       `;
     })
     .join("");
@@ -554,6 +574,13 @@ function bind() {
     if (state.place) runSearch();
   });
 
+  const onTimeChange = () => {
+    state.time = readTimeInputs();
+    if (state.place) runSearch();
+  };
+  els.hourInput?.addEventListener("change", onTimeChange);
+  els.minuteInput?.addEventListener("change", onTimeChange);
+
   els.list.addEventListener("click", (ev) => {
     const card = ev.target.closest("[data-line]");
     if (!card?.dataset.line) return;
@@ -574,7 +601,7 @@ function bind() {
 }
 
 function pickInitial() {
-  const params = new URLSearchParams(location.search);
+  const params = readUrlParams();
   const date = params.get("date");
   const time = params.get("time");
   const place = params.get("place");
@@ -609,11 +636,8 @@ async function init() {
     bind();
     calendar?.setMonthFromSelected();
     calendar?.render();
-    const ttCount = timetables?.counts?.times;
-    els.status.textContent = ttCount
-      ? `Zadej místo a spusť hledání · ${ttCount} časů z PDF`
-      : "Zadej místo a spusť hledání.";
-    els.list.innerHTML = `<div class="empty-sm">Zatím nic — vyplň formulář nebo klikni do mapy.</div>`;
+    els.status.textContent = "";
+    els.list.innerHTML = "";
     setTimeout(() => map.invalidateSize(), 50);
     if (els.placeInput.value.trim()) runSearch();
   } catch (err) {

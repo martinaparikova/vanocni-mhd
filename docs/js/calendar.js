@@ -1,4 +1,10 @@
-import { formatDateCs, monthLabel, parseIso, todayIso } from "./data.js";
+import {
+  formatDateCs,
+  monthLabel,
+  parseIso,
+  shortWeekday,
+  todayIso,
+} from "./data.js";
 
 /**
  * Sbalitelný kalendář (stejný na Jízdních řádech i Mapě).
@@ -26,7 +32,7 @@ export function createCalendar(root, opts) {
 
   function labelFor(iso) {
     if (!iso) return opts.emptyLabel || "Vyber den";
-    const wd = opts.getWeekday(iso) || "";
+    const wd = shortWeekday(opts.getWeekday(iso) || "");
     return `${wd} ${formatDateCs(iso)}`.trim();
   }
 

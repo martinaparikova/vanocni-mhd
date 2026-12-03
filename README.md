@@ -9,7 +9,7 @@ Zdroj dat: [dpp.cz/vanoce](https://www.dpp.cz/vanoce) · trasy: [PID GTFS](https
 - **Filtr linky** – např. `17`, `195` → uvidíš, jestli a kdy tam je vánoční vůz
 - **Výběr dne** – přehled vozů + odkaz na oficiální PDF jízdní řád
 - **Mapa** – trasy linek pro zvolený den (geometrie z PID GTFS)
-- **Poblíž** – místo + den + čas → vánoční vozy poblíž + odjezdy ze zastávky (časy z PDF jízdních řádů)
+- **Kolem tebe** – místo + den + čas → vánoční vozy poblíž + odjezdy ze zastávky (časy z PDF jízdních řádů)
 
 ## Struktura
 

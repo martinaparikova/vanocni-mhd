@@ -1,12 +1,16 @@
 import { createCalendar } from "./calendar.js";
 import {
+  groupByVehicleType,
+  hrefWithParams,
   lineDisplay,
   lineTitle,
   lineTitleHtml,
   loadRoutes,
   loadSchedules,
+  readUrlParams,
   todayIso,
   typeClass,
+  typeIcon,
 } from "./data.js";
 
 const state = {
@@ -14,6 +18,7 @@ const state = {
   routes: null,
   selectedDate: null,
   selectedLine: null,
+  selectedOrder: null,
   layerByLine: new Map(),
 };
 
@@ -61,7 +66,15 @@ function drawRoutes(entries) {
   const withLine = entries.filter((e) => e.line);
   const uniqueLines = [...new Map(withLine.map((e) => [e.line, e])).values()];
 
-  for (const entry of uniqueLines) {
+  for (const base of uniqueLines) {
+    const entry =
+      state.selectedLine === base.line && state.selectedOrder
+        ? withLine.find(
+            (e) =>
+              e.line === base.line &&
+              String(e.order || "") === String(state.selectedOrder),
+          ) || base
+        : base;
     const feature = featureForLine(entry.line);
     if (!feature) continue;
     const color = colorFor(entry.vehicle_type);
@@ -73,9 +86,9 @@ function drawRoutes(entries) {
       },
     });
     layer.bindPopup(
-      `<strong>${lineTitle(entry)}</strong><br><a href="./index.html?date=${entry.date}&line=${encodeURIComponent(entry.line)}">Jízdní řády</a>`,
+      `<strong>${lineTitle(entry)}</strong><br><a href="${hrefWithParams("index", { date: entry.date, line: entry.line })}">Jízdní řády</a>`,
     );
-    layer.on("click", () => selectLine(entry.line));
+    layer.on("click", () => selectLine(entry.line, entry.order || null));
     layer.addTo(routeLayer);
     state.layerByLine.set(entry.line, layer);
     layer.getLayers().forEach((l) => {
@@ -87,7 +100,15 @@ function drawRoutes(entries) {
     });
   }
 
-  if (bounds.length) map.fitBounds(bounds, { padding: [30, 30] });
+  if (bounds.length && !state.selectedLine) {
+    map.fitBounds(bounds, { padding: [30, 30] });
+  }
+}
+
+function isActiveEntry(entry) {
+  if (!entry.line || state.selectedLine !== entry.line) return false;
+  if (state.selectedOrder == null || state.selectedOrder === "") return true;
+  return String(entry.order || "") === String(state.selectedOrder);
 }
 
 function renderList(entries) {
@@ -96,36 +117,70 @@ function renderList(entries) {
     return;
   }
 
-  els.list.innerHTML = entries
-    .map((e) => {
-      const active = e.line && state.selectedLine === e.line ? "active" : "";
-      const schedule = e.schedule_pdf
-        ? `<a href="${e.schedule_pdf}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Jízdní řád</a>`
-        : "";
+  els.list.innerHTML = groupByVehicleType(entries)
+    .map(({ type, items }) => {
+      const rows = items
+        .map((e) => {
+          const active = isActiveEntry(e) ? "active" : "";
+          const schedule = e.schedule_pdf
+            ? `<a href="${e.schedule_pdf}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Jízdní řád</a>`
+            : "";
+          return `
+            <article class="entry entry-row ${active}" data-line="${e.line || ""}" data-order="${e.order || ""}">
+              <div class="entry-lead">
+                <div class="line-badge sm ${typeClass(e.vehicle_type)}">${lineDisplay(e)}</div>
+              </div>
+              <div class="entry-body">
+                <h3>${lineTitleHtml(e)}</h3>
+              </div>
+              ${schedule ? `<div class="entry-actions">${schedule}</div>` : ""}
+            </article>
+          `;
+        })
+        .join("");
       return `
-        <article class="entry entry-row ${active}" data-line="${e.line || ""}">
-          <div class="entry-lead">
-            <div class="line-badge sm ${typeClass(e.vehicle_type)}">${lineDisplay(e)}</div>
-          </div>
-          <div class="entry-body">
-            <h3>${lineTitleHtml(e)}</h3>
-          </div>
-          ${schedule ? `<div class="entry-actions">${schedule}</div>` : ""}
-        </article>
+        <section class="type-group" aria-label="${type.label}">
+          <header class="type-group-head">
+            ${typeIcon(type.id, `type-icon entry-type ${typeClass(type.id)}`)}
+            <h3>${type.label}</h3>
+            <span class="pill">${items.length}</span>
+          </header>
+          <div class="results-stack">${rows}</div>
+        </section>
       `;
     })
     .join("");
 }
 
-function selectLine(line) {
+function focusSelected() {
+  const line = state.selectedLine;
   if (!line) return;
-  state.selectedLine = state.selectedLine === line ? null : line;
-  refresh();
   const layer = state.layerByLine.get(line);
-  if (layer && state.selectedLine) {
+  if (layer) {
     map.fitBounds(layer.getBounds(), { padding: [40, 40], maxZoom: 14 });
     layer.openPopup();
   }
+  const card =
+    els.list.querySelector(
+      `[data-line="${CSS.escape(line)}"][data-order="${CSS.escape(state.selectedOrder || "")}"]`,
+    ) || els.list.querySelector(`[data-line="${CSS.escape(line)}"]`);
+  card?.scrollIntoView({ block: "nearest" });
+}
+
+function selectLine(line, order = null, { toggle = true } = {}) {
+  if (!line) return;
+  const same =
+    state.selectedLine === line &&
+    String(state.selectedOrder || "") === String(order || "");
+  if (toggle && same) {
+    state.selectedLine = null;
+    state.selectedOrder = null;
+  } else {
+    state.selectedLine = line;
+    state.selectedOrder = order || null;
+  }
+  refresh();
+  if (state.selectedLine) focusSelected();
 }
 
 function refresh() {
@@ -145,6 +200,7 @@ function bind() {
       if (!iso) return;
       state.selectedDate = iso;
       state.selectedLine = null;
+      state.selectedOrder = null;
       refresh();
     },
     getActiveDates: () => state.data.dates,
@@ -154,18 +210,22 @@ function bind() {
   els.list.addEventListener("click", (ev) => {
     const card = ev.target.closest("[data-line]");
     if (!card) return;
-    selectLine(card.dataset.line || null);
+    selectLine(card.dataset.line || null, card.dataset.order || null);
   });
 }
 
 function pickInitial() {
-  const params = new URLSearchParams(location.search);
+  const params = readUrlParams();
   const date = params.get("date");
   const line = params.get("line");
+  const order = params.get("order");
   if (date && state.data.dates.includes(date)) state.selectedDate = date;
   else if (state.data.dates.includes(todayIso())) state.selectedDate = todayIso();
   else state.selectedDate = state.data.dates[0];
-  if (line) state.selectedLine = line;
+  if (line) {
+    state.selectedLine = line;
+    state.selectedOrder = order;
+  }
 }
 
 async function init() {
@@ -176,7 +236,10 @@ async function init() {
     pickInitial();
     bind();
     refresh();
-    setTimeout(() => map.invalidateSize(), 50);
+    setTimeout(() => {
+      map.invalidateSize();
+      if (state.selectedLine) focusSelected();
+    }, 50);
   } catch (err) {
     els.list.innerHTML = `<div class="empty">${err.message}</div>`;
   }

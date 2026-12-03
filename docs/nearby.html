@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Poblíž mě · Vánoční MHD</title>
+    <title>Kolem tebe · Vánoční MHD</title>
     <meta
       name="description"
       content="Zadej místo, den a čas — zjisti, jestli poblíž pojede vánoční vůz DPP."
@@ -32,12 +32,12 @@
         <nav class="nav" aria-label="Hlavní">
           <a href="./index.html">Jízdní řády</a>
           <a href="./map.html">Mapa</a>
-          <a href="./nearby.html" aria-current="page">Poblíž</a>
+          <a href="./nearby.html" aria-current="page">Kolem tebe</a>
         </nav>
       </header>
 
       <section class="hero hero-compact">
-        <h1>Pojede to kolem tebe?</h1>
+        <h1>Pojedou kolem tebe?</h1>
         <p>
           Zadej místo, den a čas. Ukážeme vánoční vozy poblíž a nejbližší
           odjezdy ze zastávky (časy vytěžené z PDF jízdních řádů DPP).
@@ -48,7 +48,7 @@
         <aside class="map-side panel">
           <form class="nearby-form" id="nearby-form">
             <div class="filter-block">
-              <label for="place-input">Kde budeš?</label>
+              <label class="filter-label" for="place-input">Kde budeš?</label>
               <div class="place-row">
                 <input
                   type="search"
@@ -79,19 +79,19 @@
               <div class="filter-block">
                 <span class="filter-label" id="time-label">V kolik?</span>
                 <div class="time-row" role="group" aria-labelledby="time-label">
-                  <label class="time-field" for="hour-input">
-                    Hodina
+                  <div class="time-field">
+                    <label for="hour-input">Hodina</label>
                     <select id="hour-input" name="hour">
-                      <option value="0">0</option>
-                      <option value="1">1</option>
-                      <option value="2">2</option>
-                      <option value="3">3</option>
-                      <option value="4">4</option>
-                      <option value="5">5</option>
-                      <option value="6">6</option>
-                      <option value="7">7</option>
-                      <option value="8">8</option>
-                      <option value="9">9</option>
+                      <option value="0">00</option>
+                      <option value="1">01</option>
+                      <option value="2">02</option>
+                      <option value="3">03</option>
+                      <option value="4">04</option>
+                      <option value="5">05</option>
+                      <option value="6">06</option>
+                      <option value="7">07</option>
+                      <option value="8">08</option>
+                      <option value="9">09</option>
                       <option value="10">10</option>
                       <option value="11">11</option>
                       <option value="12">12</option>
@@ -107,10 +107,10 @@
                       <option value="22">22</option>
                       <option value="23">23</option>
                     </select>
-                  </label>
+                  </div>
                   <span class="time-sep" aria-hidden="true">:</span>
-                  <label class="time-field" for="minute-input">
-                    Minuta
+                  <div class="time-field">
+                    <label for="minute-input">Minuta</label>
                     <select id="minute-input" name="minute">
                       <option value="0" selected>00</option>
                       <option value="5">05</option>
@@ -125,7 +125,7 @@
                       <option value="50">50</option>
                       <option value="55">55</option>
                     </select>
-                  </label>
+                  </div>
                 </div>
               </div>
             </div>

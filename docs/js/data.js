@@ -1,7 +1,49 @@
 export async function loadSchedules() {
   const res = await fetch("./data/schedules.json", { cache: "no-cache" });
   if (!res.ok) throw new Error("Nepodařilo se načíst jízdní řády.");
-  return res.json();
+  const data = await res.json();
+  return keepFromToday(data);
+}
+
+/** Skryje historii — nechá jen dnešek a budoucí dny. */
+export function keepFromToday(data) {
+  const today = todayIso();
+  const entries = (data.entries || []).filter((e) => e.date >= today);
+  const dates = [...new Set(entries.map((e) => e.date))].sort();
+  const lines = new Set(entries.filter((e) => e.line).map((e) => String(e.line)));
+  return {
+    ...data,
+    entries,
+    dates,
+    counts: {
+      days: dates.length,
+      lines: lines.size,
+      vehicles: entries.length,
+    },
+  };
+}
+
+/**
+ * Query v hashi přežije redirect `map.html` → `/map` (npx serve clean URLs).
+ * Čte nejdřív `?…`, pak `#…`.
+ */
+export function readUrlParams() {
+  const search = new URLSearchParams(location.search);
+  if ([...search.keys()].length) return search;
+  const hash = location.hash.replace(/^#/, "");
+  if (hash.includes("=")) return new URLSearchParams(hash);
+  return search;
+}
+
+/** Odkaz se parametry — hash, ať funguje na serve i GitHub Pages. */
+export function hrefWithParams(page, params = {}) {
+  const qs = new URLSearchParams();
+  for (const [key, value] of Object.entries(params)) {
+    if (value == null || value === "") continue;
+    qs.set(key, String(value));
+  }
+  const q = qs.toString();
+  return q ? `./${page}.html#${q}` : `./${page}.html`;
 }
 
 export async function loadRoutes() {
@@ -54,6 +96,36 @@ const TYPE_ICON_PATHS = {
 export function typeIcon(type, className = "type-icon") {
   const paths = TYPE_ICON_PATHS[type] || TYPE_ICON_PATHS.tram;
   return `<span class="${className}" aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" focusable="false">${paths}</svg></span>`;
+}
+
+export function sortEntriesByLine(items, getEntry = (x) => x) {
+  return [...items].sort((a, b) => {
+    const ea = getEntry(a);
+    const eb = getEntry(b);
+    const la = ea.line ? String(ea.line) : "M";
+    const lb = eb.line ? String(eb.line) : "M";
+    const lineCmp = la.localeCompare(lb, "cs", { numeric: true });
+    if (lineCmp) return lineCmp;
+    return String(ea.order || "").localeCompare(String(eb.order || ""), "cs", {
+      numeric: true,
+    });
+  });
+}
+
+/** Seskupí záznamy podle typu vozu (tram → bus → trolley → mazací). */
+export function groupByVehicleType(items, getEntry = (x) => x) {
+  const buckets = new Map(VEHICLE_TYPES.map((t) => [t.id, []]));
+  for (const item of items) {
+    const e = getEntry(item);
+    const key = VEHICLE_TYPES.some((t) => t.id === e.vehicle_type)
+      ? e.vehicle_type
+      : "tram";
+    buckets.get(key).push(item);
+  }
+  return VEHICLE_TYPES.map((t) => ({
+    type: t,
+    items: sortEntriesByLine(buckets.get(t.id), getEntry),
+  })).filter((g) => g.items.length);
 }
 
 export function formatDateCs(iso) {

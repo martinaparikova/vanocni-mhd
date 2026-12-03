@@ -2,9 +2,12 @@ import { createCalendar } from "./calendar.js";
 import {
   VEHICLE_TYPES,
   formatDateCs,
+  groupByVehicleType,
+  hrefWithParams,
   lineDisplay,
   lineTitleHtml,
   loadSchedules,
+  readUrlParams,
   todayIso,
   typeClass,
   typeIcon,
@@ -135,6 +138,30 @@ function setLinePanel(open) {
   els.lineToggle.setAttribute("aria-expanded", open ? "true" : "false");
 }
 
+function renderEntry(e, i) {
+  const line = lineDisplay(e);
+  const schedule = e.schedule_pdf
+    ? `<a href="${e.schedule_pdf}" target="_blank" rel="noopener">Jízdní řád</a>`
+    : "";
+  const mapLink = e.line
+    ? `<a href="${hrefWithParams("map", { date: e.date, line: e.line, order: e.order })}">Mapa</a>`
+    : "";
+  return `
+    <article class="entry entry-compact" style="animation-delay:${Math.min(i, 10) * 25}ms">
+      <div class="entry-lead">
+        <div class="line-badge sm ${typeClass(e.vehicle_type)}" aria-hidden="true">${line}</div>
+      </div>
+      <div class="entry-body">
+        <h3>${lineTitleHtml(e)}</h3>
+      </div>
+      <div class="entry-actions">
+        ${schedule}
+        ${mapLink}
+      </div>
+    </article>
+  `;
+}
+
 function renderResults() {
   let rows = filteredEntries();
   if (state.selectedDate) {
@@ -154,6 +181,7 @@ function renderResults() {
   }
 
   const chunks = [];
+  let anim = 0;
   for (const [date, items] of byDate) {
     const weekday = items[0]?.weekday || "";
     const head =
@@ -163,36 +191,27 @@ function renderResults() {
             <h2>${weekday} ${formatDateCs(date)}</h2>
             <span class="pill">${items.length}</span>
           </header>`;
+    const typeBlocks = groupByVehicleType(items)
+      .map(({ type, items: typeItems }) => {
+        const rowsHtml = typeItems
+          .map((e) => renderEntry(e, anim++))
+          .join("");
+        return `
+          <section class="type-group" aria-label="${type.label}">
+            <header class="type-group-head">
+              ${typeIcon(type.id, `type-icon entry-type ${typeClass(type.id)}`)}
+              <h3>${type.label}</h3>
+              <span class="pill">${typeItems.length}</span>
+            </header>
+            <div class="results-stack">${rowsHtml}</div>
+          </section>
+        `;
+      })
+      .join("");
     chunks.push(`
       <section class="day-group" id="day-${date}">
         ${head}
-        <div class="results-stack">
-          ${items
-            .map((e, i) => {
-              const line = lineDisplay(e);
-              const schedule = e.schedule_pdf
-                ? `<a href="${e.schedule_pdf}" target="_blank" rel="noopener">Jízdní řád</a>`
-                : "";
-              const mapLink = e.line
-                ? `<a href="./map.html?date=${e.date}&line=${encodeURIComponent(e.line)}">Mapa</a>`
-                : "";
-              return `
-                <article class="entry entry-compact" style="animation-delay:${Math.min(i, 10) * 25}ms">
-                  <div class="entry-lead">
-                    <div class="line-badge sm ${typeClass(e.vehicle_type)}" aria-hidden="true">${line}</div>
-                  </div>
-                  <div class="entry-body">
-                    <h3>${lineTitleHtml(e)}</h3>
-                  </div>
-                  <div class="entry-actions">
-                    ${schedule}
-                    ${mapLink}
-                  </div>
-                </article>
-              `;
-            })
-            .join("")}
-        </div>
+        ${typeBlocks}
       </section>
     `);
   }
@@ -290,7 +309,7 @@ function bind() {
 }
 
 function applyUrlParams() {
-  const params = new URLSearchParams(location.search);
+  const params = readUrlParams();
   const line = params.get("line");
   const date = params.get("date");
   const type = params.get("type");
