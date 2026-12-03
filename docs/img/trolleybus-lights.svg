@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 88" fill="none" aria-hidden="true">
+  <!-- trolley poles + wire -->
+  <path d="M36 6h88" stroke="#c8d6e0" stroke-width="1.3" opacity=".35" stroke-linecap="round"/>
+  <path d="M56 6 L70 30" stroke="#c8d6e0" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  <path d="M104 6 L90 30" stroke="#c8d6e0" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  <!-- dark body -->
+  <path d="M16 32h120a10 10 0 0 1 10 10v20a8 8 0 0 1-8 8H24a8 8 0 0 1-8-8V40a8 8 0 0 1 8-8z" fill="#152530"/>
+  <path d="M20 32h116a7 7 0 0 1 7 7v3H20V32z" fill="#0d1820"/>
+  <!-- glowing windows -->
+  <rect x="26" y="44" width="18" height="12" rx="2" fill="#ffe08a"/>
+  <rect x="50" y="44" width="18" height="12" rx="2" fill="#ffd56a"/>
+  <rect x="74" y="44" width="18" height="12" rx="2" fill="#ffe08a"/>
+  <rect x="98" y="44" width="20" height="12" rx="2" fill="#ffd56a"/>
+  <rect x="26" y="44" width="18" height="12" rx="2" fill="#fff3c4" opacity=".3"/>
+  <rect x="74" y="44" width="18" height="12" rx="2" fill="#fff3c4" opacity=".3"/>
+  <!-- wheels -->
+  <circle cx="42" cy="72" r="6.8" fill="#0a1218"/>
+  <circle cx="42" cy="72" r="2.6" fill="#3a4a55"/>
+  <circle cx="118" cy="72" r="6.8" fill="#0a1218"/>
+  <circle cx="118" cy="72" r="2.6" fill="#3a4a55"/>
+  <!-- Christmas light wire: roof -->
+  <path d="M18 34 C34 20, 50 38, 66 22 S98 38, 114 20 S140 36, 148 30" stroke="#243440" stroke-width="1.3" fill="none" opacity=".75"/>
+  <!-- wire along belly -->
+  <path d="M22 60 C40 70, 56 54, 74 66 S108 54, 126 68 S146 58, 148 56" stroke="#243440" stroke-width="1.2" fill="none" opacity=".55"/>
+  <!-- roof bulbs -->
+  <g>
+    <circle cx="22" cy="32" r="3.3" fill="#ff4d4d"/>
+    <circle cx="22" cy="32" r="1.2" fill="#fff5f0" opacity=".75"/>
+    <circle cx="38" cy="24" r="3.1" fill="#ffe066"/>
+    <circle cx="38" cy="24" r="1.1" fill="#fffef5" opacity=".8"/>
+    <circle cx="54" cy="34" r="3.3" fill="#4ade80"/>
+    <circle cx="54" cy="34" r="1.2" fill="#f0fff5" opacity=".75"/>
+    <circle cx="70" cy="22" r="3.1" fill="#60a5fa"/>
+    <circle cx="70" cy="22" r="1.1" fill="#f0f7ff" opacity=".8"/>
+    <circle cx="86" cy="32" r="3.3" fill="#fb923c"/>
+    <circle cx="86" cy="32" r="1.2" fill="#fff8f0" opacity=".75"/>
+    <circle cx="102" cy="21" r="3.1" fill="#ff4d4d"/>
+    <circle cx="102" cy="21" r="1.1" fill="#fff5f0" opacity=".8"/>
+    <circle cx="118" cy="30" r="3.3" fill="#ffe066"/>
+    <circle cx="118" cy="30" r="1.2" fill="#fffef5" opacity=".75"/>
+    <circle cx="134" cy="24" r="3.1" fill="#4ade80"/>
+    <circle cx="134" cy="24" r="1.1" fill="#f0fff5" opacity=".8"/>
+    <circle cx="148" cy="30" r="2.9" fill="#60a5fa"/>
+    <circle cx="148" cy="30" r="1" fill="#f0f7ff" opacity=".75"/>
+  </g>
+  <!-- side bulbs -->
+  <g>
+    <circle cx="28" cy="62" r="2.7" fill="#ffe066"/>
+    <circle cx="44" cy="68" r="2.6" fill="#ff4d4d"/>
+    <circle cx="60" cy="58" r="2.7" fill="#4ade80"/>
+    <circle cx="78" cy="66" r="2.6" fill="#60a5fa"/>
+    <circle cx="96" cy="57" r="2.7" fill="#fb923c"/>
+    <circle cx="114" cy="66" r="2.6" fill="#ff4d4d"/>
+    <circle cx="132" cy="64" r="2.7" fill="#ffe066"/>
+    <circle cx="146" cy="58" r="2.5" fill="#4ade80"/>
+  </g>
+  <circle cx="38" cy="24" r="3.1" fill="#ffe066">
+    <animate attributeName="opacity" values="1;.4;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="86" cy="32" r="3.3" fill="#fb923c">
+    <animate attributeName="opacity" values=".4;1;.4" dur="1.9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="118" cy="30" r="3.3" fill="#ffe066">
+    <animate attributeName="opacity" values="1;.45;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="78" cy="66" r="2.6" fill="#60a5fa">
+    <animate attributeName="opacity" values=".45;1;.45" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+</svg>

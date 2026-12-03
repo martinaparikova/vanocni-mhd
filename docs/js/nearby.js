@@ -464,7 +464,6 @@ function renderList(results) {
           <header class="type-group-head">
             ${typeIcon(type.id, `type-icon entry-type ${typeClass(type.id)}`)}
             <h3>${type.label}</h3>
-            <span class="pill">${items.length}</span>
           </header>
           <div class="results-stack">${rows}</div>
         </section>

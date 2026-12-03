@@ -34,7 +34,6 @@ const els = {
   results: document.querySelector("#results"),
   clearBtn: document.querySelector("#clear-filters"),
   meta: document.querySelector("#meta"),
-  status: document.querySelector("#status"),
 };
 
 let calendar = null;
@@ -170,7 +169,6 @@ function renderResults() {
 
   if (!rows.length) {
     els.results.innerHTML = `<div class="empty">Pro zvolený filtr teď žádný vánoční vůz není.</div>`;
-    els.status.textContent = "0 výsledků";
     return;
   }
 
@@ -189,7 +187,6 @@ function renderResults() {
         ? ""
         : `<header class="day-group-head">
             <h2>${weekday} ${formatDateCs(date)}</h2>
-            <span class="pill">${items.length}</span>
           </header>`;
     const typeBlocks = groupByVehicleType(items)
       .map(({ type, items: typeItems }) => {
@@ -201,7 +198,6 @@ function renderResults() {
             <header class="type-group-head">
               ${typeIcon(type.id, `type-icon entry-type ${typeClass(type.id)}`)}
               <h3>${type.label}</h3>
-              <span class="pill">${typeItems.length}</span>
             </header>
             <div class="results-stack">${rowsHtml}</div>
           </section>
@@ -217,19 +213,6 @@ function renderResults() {
   }
 
   els.results.innerHTML = chunks.join("");
-
-  const typeLabel = state.vehicleType
-    ? VEHICLE_TYPES.find((t) => t.id === state.vehicleType)?.label
-    : null;
-  const bits = [`${rows.length}× vůz`];
-  if (typeLabel) bits.push(typeLabel);
-  if (state.selectedLines.size) bits.push(`${state.selectedLines.size} linek`);
-  bits.push(
-    state.selectedDate
-      ? `${weekdayFor(state.selectedDate)} ${formatDateCs(state.selectedDate)}`.trim()
-      : "všechny dny",
-  );
-  els.status.textContent = bits.join(" · ");
 }
 
 function syncDateWithFilters() {
