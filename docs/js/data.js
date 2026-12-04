@@ -1,6 +1,8 @@
+import { getLang, localeTag, localizeWeekday, t } from "./i18n.js";
+
 export async function loadSchedules() {
   const res = await fetch("./data/schedules.json", { cache: "no-cache" });
-  if (!res.ok) throw new Error("Nepodařilo se načíst jízdní řády.");
+  if (!res.ok) throw new Error(t("err.schedules"));
   const data = await res.json();
   return keepFromToday(data);
 }
@@ -48,22 +50,30 @@ export function hrefWithParams(page, params = {}) {
 
 export async function loadRoutes() {
   const res = await fetch("./data/routes.geojson", { cache: "no-cache" });
-  if (!res.ok) throw new Error("Nepodařilo se načíst trasy.");
+  if (!res.ok) throw new Error(t("err.routes"));
   return res.json();
 }
 
 export async function loadTimetables() {
   const res = await fetch("./data/timetables.json", { cache: "no-cache" });
-  if (!res.ok) throw new Error("Nepodařilo se načíst časy z jízdních řádů.");
+  if (!res.ok) throw new Error(t("err.timetables"));
   return res.json();
 }
 
-export const VEHICLE_TYPES = [
-  { id: "tram", label: "Tramvaj" },
-  { id: "bus", label: "Autobus" },
-  { id: "trolleybus", label: "Trolejbus" },
-  { id: "lubricator", label: "Mazací tramvaj" },
-];
+export const VEHICLE_TYPE_IDS = ["tram", "bus", "trolleybus", "lubricator"];
+
+/** Aktuální popisky typů vozidel podle jazyka. */
+export function vehicleTypes() {
+  return VEHICLE_TYPE_IDS.map((id) => ({ id, label: t(`type.${id}`) }));
+}
+
+/** @deprecated Prefer vehicleTypes() — labels follow active language. */
+export const VEHICLE_TYPES = VEHICLE_TYPE_IDS.map((id) => ({
+  id,
+  get label() {
+    return t(`type.${id}`);
+  },
+}));
 
 const TYPE_ICON_PATHS = {
   // pantograf T + hranaté tělo
@@ -99,14 +109,15 @@ export function typeIcon(type, className = "type-icon") {
 }
 
 export function sortEntriesByLine(items, getEntry = (x) => x) {
+  const loc = getLang() === "en" ? "en" : "cs";
   return [...items].sort((a, b) => {
     const ea = getEntry(a);
     const eb = getEntry(b);
     const la = ea.line ? String(ea.line) : "M";
     const lb = eb.line ? String(eb.line) : "M";
-    const lineCmp = la.localeCompare(lb, "cs", { numeric: true });
+    const lineCmp = la.localeCompare(lb, loc, { numeric: true });
     if (lineCmp) return lineCmp;
-    return String(ea.order || "").localeCompare(String(eb.order || ""), "cs", {
+    return String(ea.order || "").localeCompare(String(eb.order || ""), loc, {
       numeric: true,
     });
   });
@@ -114,22 +125,32 @@ export function sortEntriesByLine(items, getEntry = (x) => x) {
 
 /** Seskupí záznamy podle typu vozu (tram → bus → trolley → mazací). */
 export function groupByVehicleType(items, getEntry = (x) => x) {
-  const buckets = new Map(VEHICLE_TYPES.map((t) => [t.id, []]));
+  const types = vehicleTypes();
+  const buckets = new Map(types.map((vt) => [vt.id, []]));
   for (const item of items) {
     const e = getEntry(item);
-    const key = VEHICLE_TYPES.some((t) => t.id === e.vehicle_type)
+    const key = types.some((vt) => vt.id === e.vehicle_type)
       ? e.vehicle_type
       : "tram";
     buckets.get(key).push(item);
   }
-  return VEHICLE_TYPES.map((t) => ({
-    type: t,
-    items: sortEntriesByLine(buckets.get(t.id), getEntry),
-  })).filter((g) => g.items.length);
+  return types
+    .map((vt) => ({
+      type: vt,
+      items: sortEntriesByLine(buckets.get(vt.id), getEntry),
+    }))
+    .filter((g) => g.items.length);
 }
 
 export function formatDateCs(iso) {
   const [y, m, d] = iso.split("-").map(Number);
+  if (getLang() === "en") {
+    return new Date(y, m - 1, d).toLocaleDateString("en-GB", {
+      day: "numeric",
+      month: "long",
+      year: "numeric",
+    });
+  }
   const months = [
     "ledna",
     "února",
@@ -148,7 +169,7 @@ export function formatDateCs(iso) {
 }
 
 export function shortWeekday(name) {
-  return (name || "").slice(0, 2);
+  return localizeWeekday(name, { short: true }) || (name || "").slice(0, 2);
 }
 
 export function todayIso() {
@@ -160,7 +181,7 @@ export function todayIso() {
 }
 
 export function vehicleLabel(entry) {
-  return entry.vehicle || "Vánoční vůz";
+  return entry.vehicle || t("common.vehicle");
 }
 
 export function typeClass(type) {
@@ -177,7 +198,9 @@ export function lineDisplay(entry) {
 
 export function shortSpec(entry) {
   const v = entry.vehicle || "";
-  if (entry.vehicle_type === "lubricator" || /mazací/i.test(v)) return "Mazací";
+  if (entry.vehicle_type === "lubricator" || /mazací/i.test(v)) {
+    return t("spec.lubricator");
+  }
   if (/15T/i.test(v)) return "15T";
   if (/14T/i.test(v)) return "14T";
   if (/\bT3\b/i.test(v)) return "T3";
@@ -185,8 +208,8 @@ export function shortSpec(entry) {
   if (/NB\s*18/i.test(v)) return "NB 18";
   if (/NB\s*12/i.test(v)) return "NB 12";
   if (/24M/i.test(v)) return "24M";
-  if (/historick/i.test(v)) return "Historická";
-  return v.split("(")[0].trim() || "Vůz";
+  if (/historick/i.test(v)) return t("spec.heritage");
+  return v.split("(")[0].trim() || t("common.vehicleShort");
 }
 
 export function lineTitleParts(entry) {
@@ -219,5 +242,5 @@ export function parseIso(iso) {
 
 export function monthLabel(isoOrDate) {
   const d = typeof isoOrDate === "string" ? parseIso(isoOrDate) : isoOrDate;
-  return d.toLocaleDateString("cs-CZ", { month: "long", year: "numeric" });
+  return d.toLocaleDateString(localeTag(), { month: "long", year: "numeric" });
 }

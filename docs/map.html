@@ -3,11 +3,38 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Mapa vánočních vozů · Vánoční MHD</title>
+    <title data-i18n="meta.map.title">Mapa vánočních vozů · Vánoční MHD</title>
     <meta
       name="description"
+      data-i18n-content="meta.map.desc"
       content="Mapa linek, kde v daný den jezdí vánoční vozy DPP."
     />
+    <meta name="theme-color" content="#146b48" />
+    <link rel="canonical" href="https://martinaparikova.github.io/vanocni-mhd/map.html" />
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" href="./img/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./img/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="./img/apple-touch-icon.png" sizes="180x180" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="cs_CZ" />
+    <meta property="og:site_name" content="Vánoční MHD Praha" />
+    <meta property="og:url" content="https://martinaparikova.github.io/vanocni-mhd/map.html" />
+    <meta property="og:title" content="Mapa vánočních vozů · Vánoční MHD" />
+    <meta
+      property="og:description"
+      content="Mapa linek, kde v daný den jezdí vánoční vozy DPP."
+    />
+    <meta
+      property="og:image"
+      content="https://martinaparikova.github.io/vanocni-mhd/img/og-cover.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try {
+        var __lang = localStorage.getItem("vanocni-mhd-lang");
+        if (__lang === "en" || __lang === "cs") document.documentElement.lang = __lang;
+      } catch (e) {}
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -40,19 +67,41 @@
       <header class="topbar">
         <a class="brand" href="./index.html">
           <span class="brand-mark">Vánoční <span>MHD</span></span>
-          <span class="brand-sub">Praha · flotila DPP</span>
+          <span class="brand-sub" data-i18n="brand.sub">Praha · flotila DPP</span>
         </a>
+        <div class="lang-switch" role="group" data-i18n-aria-label="lang.label" aria-label="Jazyk">
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang="cs"
+            data-i18n-title="lang.cs"
+            title="Čeština"
+            aria-pressed="true"
+          >
+            <span class="lang-code">CZ</span>
+          </button>
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang="en"
+            data-i18n-title="lang.en"
+            title="English"
+            aria-pressed="false"
+          >
+            <span class="lang-code">EN</span>
+          </button>
+        </div>
       </header>
 
-      <nav class="nav" aria-label="Hlavní">
-        <a href="./index.html">Jízdní řády</a>
-        <a href="./map.html" aria-current="page">Mapa</a>
-        <a href="./nearby.html">Kolem tebe</a>
+      <nav class="nav" data-i18n-aria-label="nav.main" aria-label="Hlavní">
+        <a href="./index.html" data-i18n="nav.schedules">Jízdní řády</a>
+        <a href="./map.html" aria-current="page" data-i18n="nav.map">Mapa</a>
+        <a href="./nearby.html" data-i18n="nav.nearby">Kolem tebe</a>
       </nav>
 
       <section class="hero hero-compact">
-        <h1>Kde vozy jezdí</h1>
-        <p>
+        <h1 data-i18n="map.heroTitle">Kde vozy jezdí</h1>
+        <p data-i18n="map.heroIntro">
           Vyber datum, uvidíš trasy. Klikni na linku pro jízdní řád.
         </p>
       </section>
@@ -61,14 +110,14 @@
 
       <div class="map-layout">
         <aside class="map-side panel">
-          <div class="cal" id="calendar" aria-label="Kalendář dnů"></div>
+          <div class="cal" id="calendar" data-i18n-aria-label="map.calendar" aria-label="Kalendář dnů"></div>
           <div class="map-list" id="map-list"></div>
         </aside>
-        <div id="map" role="application" aria-label="Mapa linek"></div>
+        <div id="map" role="application" data-i18n-aria-label="map.mapLabel" aria-label="Mapa linek"></div>
       </div>
 
       <footer class="footer">
-        <div class="footer-sources" aria-label="Zdroje dat">
+        <div class="footer-sources" data-i18n-aria-label="map.sources" aria-label="Zdroje dat">
           <a
             class="pill"
             href="https://pid.cz/o-systemu/opendata/"
@@ -81,10 +130,24 @@
             href="https://www.dpp.cz/vanoce"
             target="_blank"
             rel="noopener"
+            data-i18n="map.fleet"
             >DPP flotila</a
           >
         </div>
-        <span>Trasy jsou orientační (běžná geometrie linky)</span>
+        <span data-i18n="map.routesNote">Trasy jsou orientační (běžná geometrie linky)</span>
+        <span>
+          <span data-i18n="map.author">Autorka:</span> Martina Rázus Paříková ·
+          <a href="mailto:martina.parikova@gmail.com"
+            >martina.parikova@gmail.com</a
+          >
+          ·
+          <a
+            href="https://github.com/martinaparikova/vanocni-mhd"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+        </span>
       </footer>
     </div>
 

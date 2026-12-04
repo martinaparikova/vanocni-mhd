@@ -11,7 +11,9 @@ import {
   todayIso,
   typeClass,
   typeIcon,
+  vehicleTypes,
 } from "./data.js";
+import { initI18n, localeTag, localizeWeekday, onLangChange, t } from "./i18n.js";
 
 const state = {
   data: null,
@@ -74,23 +76,26 @@ function weekdayFor(iso) {
 
 function renderMeta() {
   const scraped = state.data.scraped_at
-    ? new Date(state.data.scraped_at).toLocaleString("cs-CZ")
+    ? new Date(state.data.scraped_at).toLocaleString(localeTag())
     : "—";
   els.meta.innerHTML = `
-    <span class="pill">Dní: ${state.data.counts.days}</span>
-    <span class="pill">Linek: ${state.data.counts.lines}</span>
-    <span class="pill red">Vozů: ${state.data.counts.vehicles}</span>
-    <span>Aktualizace: ${scraped}</span>
+    <span class="pill">${t("meta.days", { n: state.data.counts.days })}</span>
+    <span class="pill">${t("meta.lines", { n: state.data.counts.lines })}</span>
+    <span class="pill red">${t("meta.vehicles", { n: state.data.counts.vehicles })}</span>
+    <span>${t("meta.updated", { when: scraped })}</span>
   `;
 }
 
 function renderTypeFilter() {
+  const types = vehicleTypes();
   els.typeFilter.innerHTML = `
-    <button type="button" class="seg ${!state.vehicleType ? "active" : ""}" data-type="">Vše</button>
-    ${VEHICLE_TYPES.map(
-      (t) =>
-        `<button type="button" class="seg ${state.vehicleType === t.id ? "active" : ""}" data-type="${t.id}">${typeIcon(t.id, "type-icon seg-icon")} <span>${t.label}</span></button>`,
-    ).join("")}
+    <button type="button" class="seg ${!state.vehicleType ? "active" : ""}" data-type="">${t("type.all")}</button>
+    ${types
+      .map(
+        (vt) =>
+          `<button type="button" class="seg ${state.vehicleType === vt.id ? "active" : ""}" data-type="${vt.id}">${typeIcon(vt.id, "type-icon seg-icon")} <span>${vt.label}</span></button>`,
+      )
+      .join("")}
   `;
 }
 
@@ -103,7 +108,7 @@ function renderLineOptions() {
   els.lineOptions.innerHTML = state.availableLines
     .map((line) => {
       const checked = state.selectedLines.has(line) ? "checked" : "";
-      const label = line === "M" ? "Mazací (M)" : line;
+      const label = line === "M" ? t("line.lubricator") : line;
       return `
         <label class="multi-option">
           <input type="checkbox" value="${line}" ${checked} />
@@ -119,17 +124,17 @@ function renderLineOptions() {
 function updateLineToggleText() {
   const n = state.selectedLines.size;
   if (!n) {
-    els.lineToggleText.textContent = "Všechny linky";
+    els.lineToggleText.textContent = t("line.all");
     return;
   }
   const values = [...state.selectedLines];
   if (n <= 3) {
     els.lineToggleText.textContent = values
-      .map((v) => (v === "M" ? "Mazací" : v))
+      .map((v) => (v === "M" ? t("line.lubricatorShort") : v))
       .join(", ");
     return;
   }
-  els.lineToggleText.textContent = `${n} linek`;
+  els.lineToggleText.textContent = t("line.nLines", { n });
 }
 
 function setLinePanel(open) {
@@ -140,10 +145,10 @@ function setLinePanel(open) {
 function renderEntry(e, i) {
   const line = lineDisplay(e);
   const schedule = e.schedule_pdf
-    ? `<a href="${e.schedule_pdf}" target="_blank" rel="noopener">Jízdní řád</a>`
+    ? `<a href="${e.schedule_pdf}" target="_blank" rel="noopener">${t("common.schedule")}</a>`
     : "";
   const mapLink = e.line
-    ? `<a href="${hrefWithParams("map", { date: e.date, line: e.line, order: e.order })}">Mapa</a>`
+    ? `<a href="${hrefWithParams("map", { date: e.date, line: e.line, order: e.order })}">${t("common.map")}</a>`
     : "";
   return `
     <article class="entry entry-compact" style="animation-delay:${Math.min(i, 10) * 25}ms">
@@ -168,7 +173,7 @@ function renderResults() {
   }
 
   if (!rows.length) {
-    els.results.innerHTML = `<div class="empty">Pro zvolený filtr teď žádný vánoční vůz není.</div>`;
+    els.results.innerHTML = `<div class="empty">${t("common.emptyFilter")}</div>`;
     return;
   }
 
@@ -181,7 +186,7 @@ function renderResults() {
   const chunks = [];
   let anim = 0;
   for (const [date, items] of byDate) {
-    const weekday = items[0]?.weekday || "";
+    const weekday = localizeWeekday(items[0]?.weekday || "");
     const head =
       state.selectedDate
         ? ""
@@ -234,7 +239,7 @@ function refresh() {
 function bind() {
   calendar = createCalendar(els.calendar, {
     allowEmpty: true,
-    emptyLabel: "Všechny dny",
+    emptyLabel: () => t("cal.allDays"),
     getSelectedDate: () => state.selectedDate,
     setSelectedDate: (iso) => {
       state.selectedDate = iso;
@@ -289,6 +294,11 @@ function bind() {
     setLinePanel(false);
     refresh();
   });
+
+  onLangChange(() => {
+    renderMeta();
+    refresh();
+  });
 }
 
 function applyUrlParams() {
@@ -296,13 +306,14 @@ function applyUrlParams() {
   const line = params.get("line");
   const date = params.get("date");
   const type = params.get("type");
-  if (type && VEHICLE_TYPES.some((t) => t.id === type)) state.vehicleType = type;
+  if (type && VEHICLE_TYPES.some((vt) => vt.id === type)) state.vehicleType = type;
   if (line) state.selectedLines.add(line);
   if (date && state.data.dates.includes(date)) state.selectedDate = date;
   else state.selectedDate = null;
 }
 
 async function init() {
+  initI18n();
   try {
     state.data = await loadSchedules();
     applyUrlParams();

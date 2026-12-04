@@ -5,6 +5,7 @@ import {
   shortWeekday,
   todayIso,
 } from "./data.js";
+import { t } from "./i18n.js";
 
 /**
  * Sbalitelný kalendář (stejný na Jízdních řádech i Mapě).
@@ -30,8 +31,13 @@ export function createCalendar(root, opts) {
     if (!calMonth) calMonth = new Date();
   }
 
+  function emptyLabel() {
+    if (typeof opts.emptyLabel === "function") return opts.emptyLabel();
+    return opts.emptyLabel || t("cal.pickDay");
+  }
+
   function labelFor(iso) {
-    if (!iso) return opts.emptyLabel || "Vyber den";
+    if (!iso) return emptyLabel();
     const wd = shortWeekday(opts.getWeekday(iso) || "");
     return `${wd} ${formatDateCs(iso)}`.trim();
   }
@@ -92,6 +98,16 @@ export function createCalendar(root, opts) {
       return dt.getFullYear() > year || (dt.getFullYear() === year && dt.getMonth() > month);
     });
 
+    const weekdays = [
+      t("cal.wd.mon"),
+      t("cal.wd.tue"),
+      t("cal.wd.wed"),
+      t("cal.wd.thu"),
+      t("cal.wd.fri"),
+      t("cal.wd.sat"),
+      t("cal.wd.sun"),
+    ];
+
     root.innerHTML = `
       <button type="button" class="cal-summary open" data-cal-toggle aria-expanded="true">
         <span>${label}</span>
@@ -100,16 +116,16 @@ export function createCalendar(root, opts) {
       <div class="cal-popover">
         ${
           opts.allowEmpty
-            ? `<button type="button" class="cal-all" data-cal-all>Všechny dny</button>`
+            ? `<button type="button" class="cal-all" data-cal-all>${emptyLabel()}</button>`
             : ""
         }
         <div class="cal-head">
-          <button type="button" class="cal-nav" data-cal-prev ${canPrev ? "" : "disabled"} aria-label="Předchozí měsíc">‹</button>
+          <button type="button" class="cal-nav" data-cal-prev ${canPrev ? "" : "disabled"} aria-label="${t("cal.prevMonth")}">‹</button>
           <div class="cal-title">${monthLabel(calMonth)}</div>
-          <button type="button" class="cal-nav" data-cal-next ${canNext ? "" : "disabled"} aria-label="Další měsíc">›</button>
+          <button type="button" class="cal-nav" data-cal-next ${canNext ? "" : "disabled"} aria-label="${t("cal.nextMonth")}">›</button>
         </div>
         <div class="cal-weekdays">
-          ${["Po", "Út", "St", "Čt", "Pá", "So", "Ne"].map((d) => `<span>${d}</span>`).join("")}
+          ${weekdays.map((d) => `<span>${d}</span>`).join("")}
         </div>
         <div class="cal-grid">${cells.join("")}</div>
       </div>

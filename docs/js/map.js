@@ -12,6 +12,7 @@ import {
   typeClass,
   typeIcon,
 } from "./data.js";
+import { initI18n, onLangChange, t } from "./i18n.js";
 
 const state = {
   data: null,
@@ -34,7 +35,7 @@ const map = L.map("map", { scrollWheelZoom: true }).setView([50.0755, 14.4378], 
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   attribution:
-    '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · trasy PID GTFS',
+    '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   maxZoom: 19,
 }).addTo(map);
 
@@ -57,6 +58,12 @@ function featureForLine(line) {
 
 function weekdayFor(iso) {
   return state.data.entries.find((e) => e.date === iso)?.weekday || "";
+}
+
+function updateAttribution() {
+  const el = document.querySelector(".leaflet-control-attribution");
+  if (!el) return;
+  el.innerHTML = `&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ${t("map.attribution")}`;
 }
 
 function drawRoutes(entries) {
@@ -86,7 +93,7 @@ function drawRoutes(entries) {
       },
     });
     layer.bindPopup(
-      `<strong>${lineTitle(entry)}</strong><br><a href="${hrefWithParams("index", { date: entry.date, line: entry.line })}">Jízdní řády</a>`,
+      `<strong>${lineTitle(entry)}</strong><br><a href="${hrefWithParams("index", { date: entry.date, line: entry.line })}">${t("map.schedules")}</a>`,
     );
     layer.on("click", () => selectLine(entry.line, entry.order || null));
     layer.addTo(routeLayer);
@@ -113,7 +120,7 @@ function isActiveEntry(entry) {
 
 function renderList(entries) {
   if (!entries.length) {
-    els.list.innerHTML = `<div class="empty-sm">Pro tento den nic není.</div>`;
+    els.list.innerHTML = `<div class="empty-sm">${t("map.empty")}</div>`;
     return;
   }
 
@@ -123,7 +130,7 @@ function renderList(entries) {
         .map((e) => {
           const active = isActiveEntry(e) ? "active" : "";
           const schedule = e.schedule_pdf
-            ? `<a href="${e.schedule_pdf}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Jízdní řád</a>`
+            ? `<a href="${e.schedule_pdf}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${t("common.schedule")}</a>`
             : "";
           return `
             <article class="entry entry-row ${active}" data-line="${e.line || ""}" data-order="${e.order || ""}">
@@ -184,11 +191,12 @@ function selectLine(line, order = null, { toggle = true } = {}) {
 
 function refresh() {
   const entries = entriesForDate(state.selectedDate);
-  els.status.textContent = `${entries.length} vozů na mapě`;
+  els.status.textContent = t("map.status", { n: entries.length });
   calendar?.setMonthFromSelected();
   calendar?.render();
   drawRoutes(entries);
   renderList(entries);
+  updateAttribution();
 }
 
 function bind() {
@@ -211,6 +219,8 @@ function bind() {
     if (!card) return;
     selectLine(card.dataset.line || null, card.dataset.order || null);
   });
+
+  onLangChange(() => refresh());
 }
 
 function pickInitial() {
@@ -228,6 +238,7 @@ function pickInitial() {
 }
 
 async function init() {
+  initI18n();
   try {
     const [data, routes] = await Promise.all([loadSchedules(), loadRoutes()]);
     state.data = data;

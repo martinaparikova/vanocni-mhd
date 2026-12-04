@@ -120,7 +120,51 @@ a:hover {
 .topbar {
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
   padding: 1rem 0 0.55rem;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex-shrink: 0;
+  padding: 0.2rem;
+  border-radius: 999px;
+  background: rgba(10, 40, 28, 0.22);
+  border: 1px solid rgba(244, 248, 245, 0.22);
+}
+
+.lang-btn {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: 0.28rem 0.55rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--on-bg-muted);
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background var(--ease), color var(--ease);
+}
+
+.lang-btn:hover {
+  color: var(--on-bg);
+  background: rgba(244, 248, 245, 0.12);
+}
+
+.lang-btn.active {
+  color: var(--green-deep);
+  background: #f4f8f5;
+}
+
+.lang-code {
+  line-height: 1;
 }
 
 .brand {
@@ -243,11 +287,24 @@ a:hover {
   text-shadow: 0 2px 16px rgba(10, 40, 28, 0.28);
 }
 
+html[lang="en"] .hero:not(.hero-compact) h1 {
+  max-width: 22ch;
+  text-wrap: pretty;
+}
+
 .hero p {
   margin: 0.65rem 0 0;
   max-width: 40rem;
   color: var(--on-bg-muted);
   font-size: 0.98rem;
+}
+
+.hero a {
+  color: #ffd2ce;
+}
+
+.hero a:hover {
+  color: #fff;
 }
 
 .fleet {

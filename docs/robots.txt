@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://martinaparikova.github.io/vanocni-mhd/sitemap.xml

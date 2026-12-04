@@ -13,6 +13,7 @@ import {
   typeClass,
   typeIcon,
 } from "./data.js";
+import { getLang, initI18n, localizeWeekday, onLangChange, t } from "./i18n.js";
 
 const PRAHA = { lat: 50.0755, lon: 14.4378 };
 const EARTH_M = 6371000;
@@ -56,7 +57,7 @@ const map = L.map("map", { scrollWheelZoom: true }).setView(
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   attribution:
-    '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · trasy PID GTFS',
+    '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   maxZoom: 19,
 }).addTo(map);
 
@@ -73,6 +74,12 @@ function weekdayFor(iso) {
   return state.data.entries.find((e) => e.date === iso)?.weekday || "";
 }
 
+function updateAttribution() {
+  const el = document.querySelector(".leaflet-control-attribution");
+  if (!el) return;
+  el.innerHTML = `&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ${t("nearby.attribution")}`;
+}
+
 function toXY(lat, lon, lat0) {
   const cos = Math.cos((lat0 * Math.PI) / 180);
   return [(lon * Math.PI) / 180 * cos * EARTH_M, (lat * Math.PI) / 180 * EARTH_M];
@@ -82,8 +89,8 @@ function distPointToSegment(px, py, ax, ay, bx, by) {
   const dx = bx - ax;
   const dy = by - ay;
   if (dx === 0 && dy === 0) return Math.hypot(px - ax, py - ay);
-  const t = Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / (dx * dx + dy * dy)));
-  return Math.hypot(px - (ax + t * dx), py - (ay + t * dy));
+  const tParam = Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / (dx * dx + dy * dy)));
+  return Math.hypot(px - (ax + tParam * dx), py - (ay + tParam * dy));
 }
 
 function minDistToCoords(lat, lon, coords) {
@@ -145,13 +152,12 @@ function nextDepartures(times, aroundHhmm, limit = 3) {
   const start = serviceMinute(aroundHhmm);
   const end = start + TIME_WINDOW_MIN;
   const upcoming = times
-    .map((t) => ({ time: t, at: serviceMinute(t) }))
+    .map((tt) => ({ time: tt, at: serviceMinute(tt) }))
     .filter((x) => x.at >= start - 5 && x.at <= end)
     .sort((a, b) => a.at - b.at);
   if (upcoming.length) return upcoming.slice(0, limit).map((x) => x.time);
-  // nic v okně — další 1–2 po zvoleném čase (i přes půlnoc v datech)
   const later = times
-    .map((t) => ({ time: t, at: serviceMinute(t) }))
+    .map((tt) => ({ time: tt, at: serviceMinute(tt) }))
     .filter((x) => x.at >= start)
     .sort((a, b) => a.at - b.at);
   return later.slice(0, Math.min(2, limit)).map((x) => x.time);
@@ -186,7 +192,8 @@ function featureForLine(line) {
 
 function formatDistance(m) {
   if (m < 1000) return `${Math.round(m)} m`;
-  return `${(m / 1000).toFixed(1).replace(".", ",")} km`;
+  const km = (m / 1000).toFixed(1);
+  return getLang() === "en" ? `${km} km` : `${km.replace(".", ",")} km`;
 }
 
 function setPlace({ lat, lon, label }) {
@@ -199,9 +206,11 @@ function setPlace({ lat, lon, label }) {
 function updateUserPin() {
   if (!state.place) return;
   const { lat, lon } = state.place;
-  if (userMarker) userMarker.setLatLng([lat, lon]);
-  else {
-    userMarker = L.marker([lat, lon], { title: "Tvoje místo" }).addTo(map);
+  if (userMarker) {
+    userMarker.setLatLng([lat, lon]);
+    userMarker.setTooltipContent?.(t("nearby.myPlace"));
+  } else {
+    userMarker = L.marker([lat, lon], { title: t("nearby.myPlace") }).addTo(map);
   }
   if (radiusCircle) radiusCircle.setLatLng([lat, lon]).setRadius(state.radiusM);
   else {
@@ -309,7 +318,7 @@ async function geocode(query) {
 
 async function resolvePlaceFromInput() {
   const q = els.placeInput.value.trim();
-  if (!q) throw new Error("Nejdřív zadej místo.");
+  if (!q) throw new Error(t("nearby.needPlace"));
   if (
     state.place &&
     state.place.label === q
@@ -317,7 +326,7 @@ async function resolvePlaceFromInput() {
     return state.place;
   }
   const hits = await geocode(q);
-  if (!hits.length) throw new Error("Místo se nepodařilo najít. Zkus jiný název nebo klikni do mapy.");
+  if (!hits.length) throw new Error(t("nearby.placeFail"));
   setPlace(hits[0]);
   return state.place;
 }
@@ -345,7 +354,6 @@ function findNearby() {
       ? nextDepartures(stop.times, state.time)
       : [];
 
-    // když máme jízdní řád u zastávky a v okně nic nejede, vůz stejně ukaž
     out.push({
       entry,
       dist,
@@ -399,7 +407,7 @@ function drawResults(results) {
       ? `<br>${stopBits.stop.name}${stopBits.departures?.length ? ` · ${stopBits.departures.join(", ")}` : ""}`
       : "";
     layer.bindPopup(
-      `<strong>${lineTitle(entry)}</strong><br>${formatDistance(dist)} od tebe${stopLine}<br><a href="${entry.schedule_pdf || "#"}" target="_blank" rel="noopener">Jízdní řád</a>`,
+      `<strong>${lineTitle(entry)}</strong><br>${t("nearby.fromYou", { dist: formatDistance(dist) })}${stopLine}<br><a href="${entry.schedule_pdf || "#"}" target="_blank" rel="noopener">${t("common.schedule")}</a>`,
     );
     layer.on("click", () => {
       state.selectedLine = entry.line;
@@ -425,7 +433,7 @@ function drawResults(results) {
 
 function renderList(results) {
   if (!results.length) {
-    els.list.innerHTML = `<div class="empty-sm">V okruhu ${formatDistance(state.radiusM)} ten den žádný vánoční vůz nejede. Zkus větší vzdálenost nebo jiný den.</div>`;
+    els.list.innerHTML = `<div class="empty-sm">${t("nearby.empty", { radius: formatDistance(state.radiusM) })}</div>`;
     return;
   }
 
@@ -437,12 +445,12 @@ function renderList(results) {
           const active =
             entry.line && state.selectedLine === entry.line ? "active" : "";
           const schedule = entry.schedule_pdf
-            ? `<a href="${entry.schedule_pdf}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Jízdní řád</a>`
+            ? `<a href="${entry.schedule_pdf}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${t("common.schedule")}</a>`
             : "";
           const when = departures?.length
-            ? `odjezdy ${departures.join(", ")}`
-            : `kolem ${state.time} (čas v PDF nejasný)`;
-          const where = stop ? stop.name : "trasa poblíž";
+            ? t("nearby.departures", { times: departures.join(", ") })
+            : t("nearby.aroundTime", { time: state.time });
+          const where = stop ? stop.name : t("nearby.routeNear");
           const i = anim++;
           return `
             <article class="entry entry-row ${active}" data-line="${entry.line || ""}" style="animation-delay:${Math.min(i, 10) * 25}ms">
@@ -475,25 +483,36 @@ function renderList(results) {
 async function runSearch() {
   try {
     els.searchBtn.disabled = true;
-    els.status.textContent = "Hledám…";
+    els.status.textContent = t("nearby.searching");
     state.time = readTimeInputs();
     state.radiusM = Number(els.radiusInput.value) || 800;
     await resolvePlaceFromInput();
     updateUserPin();
     state.selectedLine = null;
     state.results = findNearby();
-    const wd = weekdayFor(state.selectedDate);
+    const wd = localizeWeekday(weekdayFor(state.selectedDate));
     const placeLabel = state.place.label;
+    const when = `${wd} ${formatDateCs(state.selectedDate)}`;
     if (!state.results.length) {
-      els.status.textContent = `Nic poblíž · ${placeLabel} · ${wd} ${formatDateCs(state.selectedDate)} · ${state.time}`;
+      els.status.textContent = t("nearby.statusNone", {
+        place: placeLabel,
+        when,
+        time: state.time,
+      });
     } else {
-      els.status.textContent = `${state.results.length}× vůz poblíž · ${placeLabel} · ${wd} ${formatDateCs(state.selectedDate)} · ${state.time}`;
+      els.status.textContent = t("nearby.statusSome", {
+        n: state.results.length,
+        place: placeLabel,
+        when,
+        time: state.time,
+      });
     }
     renderList(state.results);
     drawResults(state.results);
   } catch (err) {
-    els.status.textContent = err.message || "Hledání selhalo.";
-    els.list.innerHTML = `<div class="empty-sm">${err.message || "Hledání selhalo."}</div>`;
+    const msg = err.message || t("nearby.searchFail");
+    els.status.textContent = msg;
+    els.list.innerHTML = `<div class="empty-sm">${msg}</div>`;
   } finally {
     els.searchBtn.disabled = false;
   }
@@ -547,21 +566,21 @@ function bind() {
 
   els.geoBtn.addEventListener("click", () => {
     if (!navigator.geolocation) {
-      els.status.textContent = "Prohlížeč nepodporuje geolokaci.";
+      els.status.textContent = t("nearby.noGeo");
       return;
     }
-    els.status.textContent = "Zjišťuji polohu…";
+    els.status.textContent = t("nearby.locating");
     navigator.geolocation.getCurrentPosition(
       (pos) => {
         setPlace({
           lat: pos.coords.latitude,
           lon: pos.coords.longitude,
-          label: "Moje poloha",
+          label: t("nearby.myLocation"),
         });
         runSearch();
       },
       () => {
-        els.status.textContent = "Polohu se nepodařilo získat. Zadej místo ručně nebo klikni do mapy.";
+        els.status.textContent = t("nearby.geoFail");
       },
       { enableHighAccuracy: true, timeout: 10000 },
     );
@@ -597,6 +616,22 @@ function bind() {
     });
     runSearch();
   });
+
+  onLangChange(() => {
+    updateAttribution();
+    calendar?.render();
+    if (state.place) {
+      if (state.place.label === "Moje poloha" || state.place.label === "My location") {
+        state.place.label = t("nearby.myLocation");
+        els.placeInput.value = state.place.label;
+      }
+      if (userMarker) userMarker.options.title = t("nearby.myPlace");
+      runSearch();
+    } else {
+      renderList(state.results);
+      drawResults(state.results);
+    }
+  });
 }
 
 function pickInitial() {
@@ -620,6 +655,7 @@ function pickInitial() {
 }
 
 async function init() {
+  initI18n();
   try {
     const [data, routes, timetables] = await Promise.all([
       loadSchedules(),
@@ -629,12 +665,13 @@ async function init() {
     state.data = data;
     state.routes = routes;
     state.timetablesByPdf = new Map(
-      (timetables?.timetables || []).map((t) => [t.schedule_pdf, t]),
+      (timetables?.timetables || []).map((tt) => [tt.schedule_pdf, tt]),
     );
     pickInitial();
     bind();
     calendar?.setMonthFromSelected();
     calendar?.render();
+    updateAttribution();
     els.status.textContent = "";
     els.list.innerHTML = "";
     setTimeout(() => map.invalidateSize(), 50);

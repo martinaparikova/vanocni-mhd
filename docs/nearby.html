@@ -3,11 +3,38 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Kolem tebe · Vánoční MHD</title>
+    <title data-i18n="meta.nearby.title">Kolem tebe · Vánoční MHD</title>
     <meta
       name="description"
+      data-i18n-content="meta.nearby.desc"
       content="Zadej místo, den a čas — zjisti, jestli poblíž pojede vánoční vůz DPP."
     />
+    <meta name="theme-color" content="#146b48" />
+    <link rel="canonical" href="https://martinaparikova.github.io/vanocni-mhd/nearby.html" />
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" href="./img/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./img/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="./img/apple-touch-icon.png" sizes="180x180" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="cs_CZ" />
+    <meta property="og:site_name" content="Vánoční MHD Praha" />
+    <meta property="og:url" content="https://martinaparikova.github.io/vanocni-mhd/nearby.html" />
+    <meta property="og:title" content="Kolem tebe · Vánoční MHD" />
+    <meta
+      property="og:description"
+      content="Zadej místo, den a čas — zjisti, jestli poblíž pojede vánoční vůz DPP."
+    />
+    <meta
+      property="og:image"
+      content="https://martinaparikova.github.io/vanocni-mhd/img/og-cover.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try {
+        var __lang = localStorage.getItem("vanocni-mhd-lang");
+        if (__lang === "en" || __lang === "cs") document.documentElement.lang = __lang;
+      } catch (e) {}
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -40,19 +67,41 @@
       <header class="topbar">
         <a class="brand" href="./index.html">
           <span class="brand-mark">Vánoční <span>MHD</span></span>
-          <span class="brand-sub">Praha · flotila DPP</span>
+          <span class="brand-sub" data-i18n="brand.sub">Praha · flotila DPP</span>
         </a>
+        <div class="lang-switch" role="group" data-i18n-aria-label="lang.label" aria-label="Jazyk">
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang="cs"
+            data-i18n-title="lang.cs"
+            title="Čeština"
+            aria-pressed="true"
+          >
+            <span class="lang-code">CZ</span>
+          </button>
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang="en"
+            data-i18n-title="lang.en"
+            title="English"
+            aria-pressed="false"
+          >
+            <span class="lang-code">EN</span>
+          </button>
+        </div>
       </header>
 
-      <nav class="nav" aria-label="Hlavní">
-        <a href="./index.html">Jízdní řády</a>
-        <a href="./map.html">Mapa</a>
-        <a href="./nearby.html" aria-current="page">Kolem tebe</a>
+      <nav class="nav" data-i18n-aria-label="nav.main" aria-label="Hlavní">
+        <a href="./index.html" data-i18n="nav.schedules">Jízdní řády</a>
+        <a href="./map.html" data-i18n="nav.map">Mapa</a>
+        <a href="./nearby.html" aria-current="page" data-i18n="nav.nearby">Kolem tebe</a>
       </nav>
 
       <section class="hero hero-compact">
-        <h1>Pojedou kolem tebe?</h1>
-        <p>
+        <h1 data-i18n="nearby.heroTitle">Pojedou kolem tebe?</h1>
+        <p data-i18n="nearby.heroIntro">
           Zadej místo, den a čas. Ukážeme vánoční vozy poblíž a nejbližší
           odjezdy ze zastávky (časy vytěžené z PDF jízdních řádů DPP).
         </p>
@@ -62,12 +111,13 @@
         <aside class="map-side panel">
           <form class="nearby-form" id="nearby-form">
             <div class="filter-block">
-              <label class="filter-label" for="place-input">Kde budeš?</label>
+              <label class="filter-label" for="place-input" data-i18n="nearby.place">Kde budeš?</label>
               <div class="place-row">
                 <input
                   type="search"
                   id="place-input"
                   name="place"
+                  data-i18n-placeholder="nearby.placePh"
                   placeholder="např. Anděl, Václavské náměstí…"
                   autocomplete="street-address"
                   required
@@ -76,6 +126,8 @@
                   type="button"
                   class="btn secondary btn-icon"
                   id="geo-btn"
+                  data-i18n-title="nearby.geo"
+                  data-i18n-aria-label="nearby.geo"
                   title="Použít mou polohu"
                   aria-label="Použít mou polohu"
                 >
@@ -87,14 +139,14 @@
 
             <div class="nearby-grid">
               <div class="filter-block">
-                <span class="filter-label" id="day-label">Den</span>
+                <span class="filter-label" id="day-label" data-i18n="nearby.day">Den</span>
                 <div class="cal" id="calendar" aria-labelledby="day-label"></div>
               </div>
               <div class="filter-block">
-                <span class="filter-label" id="time-label">V kolik?</span>
+                <span class="filter-label" id="time-label" data-i18n="nearby.time">V kolik?</span>
                 <div class="time-row" role="group" aria-labelledby="time-label">
                   <div class="time-field">
-                    <label for="hour-input">Hodina</label>
+                    <label for="hour-input" data-i18n="nearby.hour">Hodina</label>
                     <select id="hour-input" name="hour">
                       <option value="0">00</option>
                       <option value="1">01</option>
@@ -124,7 +176,7 @@
                   </div>
                   <span class="time-sep" aria-hidden="true">:</span>
                   <div class="time-field">
-                    <label for="minute-input">Minuta</label>
+                    <label for="minute-input" data-i18n="nearby.minute">Minuta</label>
                     <select id="minute-input" name="minute">
                       <option value="0" selected>00</option>
                       <option value="5">05</option>
@@ -145,17 +197,17 @@
             </div>
 
             <div class="filter-block">
-              <label class="filter-label" for="radius-input">Jak daleko?</label>
+              <label class="filter-label" for="radius-input" data-i18n="nearby.radius">Jak daleko?</label>
               <select id="radius-input" name="radius">
-                <option value="400">do 400 m</option>
-                <option value="800" selected>do 800 m</option>
-                <option value="1500">do 1,5 km</option>
-                <option value="3000">do 3 km</option>
+                <option value="400" data-i18n="nearby.r400">do 400 m</option>
+                <option value="800" selected data-i18n="nearby.r800">do 800 m</option>
+                <option value="1500" data-i18n="nearby.r1500">do 1,5 km</option>
+                <option value="3000" data-i18n="nearby.r3000">do 3 km</option>
               </select>
             </div>
 
-            <button class="btn" type="submit" id="search-btn">Hledat vozy</button>
-            <p class="hint" id="hint">
+            <button class="btn" type="submit" id="search-btn" data-i18n="nearby.search">Hledat vozy</button>
+            <p class="hint" id="hint" data-i18n="nearby.hint">
               Tip: místo můžeš vybrat i kliknutím do mapy.
             </p>
           </form>
@@ -163,11 +215,11 @@
           <p class="meta-row status-line" id="status"></p>
           <div class="map-list" id="nearby-list"></div>
         </aside>
-        <div id="map" role="application" aria-label="Mapa okolí"></div>
+        <div id="map" role="application" data-i18n-aria-label="nearby.mapLabel" aria-label="Mapa okolí"></div>
       </div>
 
       <footer class="footer">
-        <div class="footer-sources" aria-label="Zdroje dat">
+        <div class="footer-sources" data-i18n-aria-label="nearby.sources" aria-label="Zdroje dat">
           <a
             class="pill"
             href="https://pid.cz/o-systemu/opendata/"
@@ -180,10 +232,24 @@
             href="https://www.dpp.cz/vanoce"
             target="_blank"
             rel="noopener"
+            data-i18n="nearby.fleet"
             >DPP flotila</a
           >
         </div>
-        <span>Časy z PDF mohou mít drobné nepřesnosti · platí oficiální jízdní řád DPP</span>
+        <span data-i18n="nearby.pdfNote">Časy z PDF mohou mít drobné nepřesnosti · platí oficiální jízdní řád DPP</span>
+        <span>
+          <span data-i18n="nearby.author">Autorka:</span> Martina Rázus Paříková ·
+          <a href="mailto:martina.parikova@gmail.com"
+            >martina.parikova@gmail.com</a
+          >
+          ·
+          <a
+            href="https://github.com/martinaparikova/vanocni-mhd"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+        </span>
       </footer>
     </div>
 
