@@ -1,14 +1,14 @@
 {
   "source": "https://www.dpp.cz/vanoce",
-  "scraped_at": "2026-12-10T06:13:38+00:00",
+  "scraped_at": "2026-12-11T06:13:31+00:00",
   "season": {
     "start": "2026-11-28",
     "end": "2027-01-06"
   },
   "counts": {
-    "entries": 182,
+    "entries": 188,
     "days": 40,
-    "lines": 18,
+    "lines": 21,
     "vehicles": 10
   },
   "lines": [
@@ -17,12 +17,15 @@
     "136",
     "141",
     "15",
+    "17",
     "175",
     "177",
     "200",
     "21",
     "23",
     "24",
+    "25",
+    "3",
     "30",
     "4",
     "42",
@@ -1097,6 +1100,18 @@
     {
       "date": "2026-12-14",
       "weekday": "Pondělí",
+      "vehicle": "Škoda 14T (ev. č. 9170)",
+      "vehicle_type": "tram",
+      "ev_numbers": "9170",
+      "line": "30",
+      "order": "6",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%2030_6%20PD_14.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "Pondělí",
       "vehicle": "Historická souprava (ev. č. 2272 + 1419)",
       "vehicle_type": "tram",
       "ev_numbers": "2272 + 1419",
@@ -1152,6 +1167,18 @@
       "order": "1",
       "pattern": null,
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%2015_1%20PD_15.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "Úterý",
+      "vehicle": "Škoda 14T (ev. č. 9170)",
+      "vehicle_type": "tram",
+      "ev_numbers": "9170",
+      "line": "17",
+      "order": "33",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%2017_33%20PD_15.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1229,6 +1256,18 @@
     {
       "date": "2026-12-16",
       "weekday": "Středa",
+      "vehicle": "Škoda 14T (ev. č. 9170)",
+      "vehicle_type": "tram",
+      "ev_numbers": "9170",
+      "line": "25",
+      "order": "10",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%2025_10%20PD_16.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "Středa",
       "vehicle": "T3 (ev. č. 8308 + 8309)",
       "vehicle_type": "tram",
       "ev_numbers": "8308 + 8309",
@@ -1301,6 +1340,18 @@
     {
       "date": "2026-12-17",
       "weekday": "Čtvrtek",
+      "vehicle": "Škoda 14T (ev. č. 9170)",
+      "vehicle_type": "tram",
+      "ev_numbers": "9170",
+      "line": "24",
+      "order": "9",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%2024_9%20PD_17.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "Čtvrtek",
       "vehicle": "Historická souprava (ev. č. 2272 + 1419)",
       "vehicle_type": "tram",
       "ev_numbers": "2272 + 1419",
@@ -1332,6 +1383,18 @@
       "order": null,
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "Pátek",
+      "vehicle": "Škoda 14T (ev. č. 9170)",
+      "vehicle_type": "tram",
+      "ev_numbers": "9170",
+      "line": "17",
+      "order": "22",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%2017_22%20PD_18.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1428,6 +1491,18 @@
       "order": "13",
       "pattern": "Soboty a neděle",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_13%20SONE%20od%2029.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-19",
+      "weekday": "Sobota",
+      "vehicle": "Škoda 14T (ev. č. 9170)",
+      "vehicle_type": "tram",
+      "ev_numbers": "9170",
+      "line": "3",
+      "order": "3",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%203_3%20SONE_19.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
