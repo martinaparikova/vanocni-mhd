@@ -1,59 +1,67 @@
 ﻿date,weekday,line,order,vehicle,vehicle_type,ev_numbers,pattern,schedule_pdf
-2026-11-28,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-11-28,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle do 13. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-11-28,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle od 19. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf
 2026-11-28,Sobota,23,13,T3 (ev. č. 8083),tram,8083,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_13%20SONE%20od%2029.11.2026.pdf
 2026-11-28,Sobota,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20SONE%20od%2029.11.2026.pdf
 2026-11-28,Sobota,42,2,Tatra K2 (ev. č. 7000),tram,7000,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20SONE%20od%2029.%2011.2026.pdf
-2026-11-29,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-11-29,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle do 13. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-11-29,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle od 19. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf
 2026-11-29,Neděle,23,13,T3 (ev. č. 8083),tram,8083,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_13%20SONE%20od%2029.11.2026.pdf
 2026-11-29,Neděle,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20SONE%20od%2029.11.2026.pdf
 2026-11-29,Neděle,42,2,Tatra K2 (ev. č. 7000),tram,7000,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20SONE%20od%2029.%2011.2026.pdf
-2026-11-30,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-11-30,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-11-30,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-11-30,Pondělí,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-11-30,Pondělí,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-11-30,Pondělí,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
-2026-12-01,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-01,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-01,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-01,Úterý,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-01,Úterý,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
-2026-12-02,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-02,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-02,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-02,Středa,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-02,Středa,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-02,Středa,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
-2026-12-03,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-03,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-03,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-03,Čtvrtek,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-03,Čtvrtek,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
-2026-12-04,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-04,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-04,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-04,Pátek,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-04,Pátek,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-04,Pátek,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
-2026-12-05,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-05,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle do 13. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-05,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle od 19. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf
 2026-12-05,Sobota,23,13,T3 (ev. č. 8083),tram,8083,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_13%20SONE%20od%2029.11.2026.pdf
 2026-12-05,Sobota,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20SONE%20od%2029.11.2026.pdf
 2026-12-05,Sobota,42,2,Tatra K2 (ev. č. 7000),tram,7000,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20SONE%20od%2029.%2011.2026.pdf
-2026-12-06,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-06,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle do 13. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-06,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle od 19. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf
 2026-12-06,Neděle,23,13,T3 (ev. č. 8083),tram,8083,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_13%20SONE%20od%2029.11.2026.pdf
 2026-12-06,Neděle,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20SONE%20od%2029.11.2026.pdf
 2026-12-06,Neděle,42,2,Tatra K2 (ev. č. 7000),tram,7000,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20SONE%20od%2029.%2011.2026.pdf
-2026-12-07,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-07,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-07,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-07,Pondělí,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-07,Pondělí,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-07,Pondělí,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
-2026-12-08,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-08,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-08,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-08,Úterý,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-08,Úterý,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
-2026-12-09,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-09,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-09,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-09,Středa,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-09,Středa,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-09,Středa,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
-2026-12-10,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
-2026-12-10,Čtvrtek,1,2,Škoda 14T (ev. č. 9170),tram,9170,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%201_2%20PD_%2010.12.2026.pdf
-2026-12-10,Čtvrtek,141,2,Autobus SOR NB 12 (ev. č. 4073),bus,4073,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20141_2%20PD_10.12.2026.pdf
-2026-12-10,Čtvrtek,177,7,Autobus SOR NB 18 (ev. č. 6966),bus,6966,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20177_7%20PD_10.12.2026.pdf
+2026-12-10,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-10,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-10,Čtvrtek,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
-2026-12-10,Čtvrtek,30,1,T3 (ev. č. 8308 + 8309),tram,8308 + 8309,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%2030_1%20PD_10.12.2026.pdf
 2026-12-10,Čtvrtek,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
-2026-12-10,Čtvrtek,59,7,Trolejbus Škoda-Solaris 24M (ev. č. 407),trolleybus,407,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_7%20PD_10.12.2026.pdf
-2026-12-10,Čtvrtek,9,32,Škoda 15T (ev. č. 9401),tram,9401,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%209_32%20PD_10.12.2026.pdf
-2026-12-11,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-11,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-11,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-11,Pátek,175,4,Autobus SOR NB 12 (ev. č. 4073),bus,4073,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20175_4%20PD_11.12.2026.pdf
 2026-12-11,Pátek,177,7,Autobus SOR NB 18 (ev. č. 6966),bus,6966,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20177_7%20PD_11.12.2026.pdf
 2026-12-11,Pátek,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
@@ -61,8 +69,10 @@
 2026-12-11,Pátek,4,9,Škoda 15T (ev. č. 9401),tram,9401,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%204_9%20PD_11.12.2026.pdf
 2026-12-11,Pátek,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-11,Pátek,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
+2026-12-11,Pátek,59,2,Trolejbus Škoda-Solaris 24M (ev. č. 407),trolleybus,407,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_2%20PD_11.12.2026.pdf
 2026-12-11,Pátek,7,4,T3 (ev. č. 8308 + 8309),tram,8308 + 8309,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%207_4%20PD_11.12.2026.pdf
-2026-12-12,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-12,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle do 13. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-12,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle od 19. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf
 2026-12-12,Sobota,1,7,Škoda 14T (ev. č. 9170),tram,9170,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%201_7%20SONE_12.12.2026.pdf
 2026-12-12,Sobota,175,4,Autobus SOR NB 12 (ev. č. 4073),bus,4073,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20175_4%20SONE_12.12.2026.pdf
 2026-12-12,Sobota,177,9,Autobus SOR NB 18 (ev. č. 6966),bus,6966,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20177_9%20SO_12.12.2026.pdf
@@ -71,119 +81,165 @@
 2026-12-12,Sobota,42,2,Tatra K2 (ev. č. 7000),tram,7000,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20SONE%20od%2029.%2011.2026.pdf
 2026-12-12,Sobota,5,18,T3 (ev. č. 8308 + 8309),tram,8308 + 8309,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%205_18%20SONE_12.12.2026.pdf
 2026-12-12,Sobota,5,17,Škoda 15T (ev. č. 9401),tram,9401,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%205_17%20SONE_12.12.2026.pdf
-2026-12-13,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-12,Sobota,59,2,Trolejbus Škoda-Solaris 24M (ev. č. 407),trolleybus,407,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_2%20SONE_12.12.2026.pdf
+2026-12-13,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle do 13. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-13,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle od 19. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf
 2026-12-13,Neděle,175,2,Autobus SOR NB 12 (ev. č. 4073),bus,4073,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20175_2%20NE_13.12.2026.pdf
 2026-12-13,Neděle,200,3,Autobus SOR NB 18 (ev. č. 6966),bus,6966,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20200_3%20SONE_13.12.2026.pdf
 2026-12-13,Neděle,23,13,T3 (ev. č. 8083),tram,8083,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_13%20SONE%20od%2029.11.2026.pdf
 2026-12-13,Neděle,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20SONE%20od%2029.11.2026.pdf
 2026-12-13,Neděle,42,2,Tatra K2 (ev. č. 7000),tram,7000,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20SONE%20od%2029.%2011.2026.pdf
 2026-12-13,Neděle,5,2,T3 (ev. č. 8308 + 8309),tram,8308 + 8309,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%205_2%20SONE_13.12.2026.pdf
+2026-12-13,Neděle,59,7,Trolejbus Škoda-Solaris 24M (ev. č. 407),trolleybus,407,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_7%20SONE_13.12.2026.pdf
 2026-12-13,Neděle,7,12,Škoda 15T (ev. č. 9401),tram,9401,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%207_12%20SONE_13.12.2026.pdf
-2026-12-14,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-14,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-14,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
+2026-12-14,Pondělí,109,9,Autobus SOR NB 12 (ev. č. 4073),bus,4073,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20109_9%20PD_14.12.2026.pdf
 2026-12-14,Pondělí,136,19,Autobus SOR NB 18 (ev. č. 6966),bus,6966,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20136_19%20PD_14.12.2026.pdf
 2026-12-14,Pondělí,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-14,Pondělí,30,7,T3 (ev. č. 8308 + 8309),tram,8308 + 8309,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%2030_7%20PD_14.12.2026.pdf
 2026-12-14,Pondělí,30,6,Škoda 14T (ev. č. 9170),tram,9170,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%2030_6%20PD_14.12.2026.pdf
 2026-12-14,Pondělí,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-14,Pondělí,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
+2026-12-14,Pondělí,59,9,Trolejbus Škoda-Solaris 24M (ev. č. 407),trolleybus,407,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_9%20PD_14.12.2026.pdf
 2026-12-14,Pondělí,9,44,Škoda 15T (ev. č. 9401),tram,9401,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%209_44%20PD_14.12.2026.pdf
-2026-12-15,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-15,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-15,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
+2026-12-15,Úterý,126,6,Autobus SOR NB 12 (ev. č. 4073),bus,4073,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20126_6%20PD_15.12.2026.pdf
 2026-12-15,Úterý,15,1,Škoda 15T (ev. č. 9401),tram,9401,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%2015_1%20PD_15.12.2026.pdf
 2026-12-15,Úterý,17,33,Škoda 14T (ev. č. 9170),tram,9170,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%2017_33%20PD_15.12.2026.pdf
+2026-12-15,Úterý,200,4,Autobus SOR NB 18 (ev. č. 6966),bus,6966,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20200_4%20PD_15.12.2026.pdf
 2026-12-15,Úterý,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-15,Úterý,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-15,Úterý,7,4,T3 (ev. č. 8308 + 8309),tram,8308 + 8309,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%207_4%20PD_15.12.2026.pdf
-2026-12-16,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
-2026-12-16,Středa,21,15,Škoda 15T (ev. č. 9401),tram,9401,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%2021_15%20PD_16.12.2026.pdf
+2026-12-16,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-16,Středa,,,Mazací tramvaj,lubricator,,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20pouze%2016.12.2026.pdf
+2026-12-16,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
+2026-12-16,Středa,133,2,Autobus SOR NB 12 (ev. č. 4073),bus,4073,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20133_2%20PD_16.12.2026.pdf
+2026-12-16,Středa,135,7,Autobus SOR NB 18 (ev. č. 6966),bus,6966,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20135_7%20PD_16.12.2026.pdf
 2026-12-16,Středa,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-16,Středa,25,10,Škoda 14T (ev. č. 9170),tram,9170,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%2025_10%20PD_16.12.2026.pdf
 2026-12-16,Středa,30,1,T3 (ev. č. 8308 + 8309),tram,8308 + 8309,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%2030_1%20PD_16.12.2026.pdf
 2026-12-16,Středa,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-16,Středa,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
-2026-12-17,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-16,Středa,9,1,Škoda 15T (ev. č. 9401),tram,9401,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%209_1%20PD_16.12.2026.pdf
+2026-12-17,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-17,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
+2026-12-17,Čtvrtek,136,17,Autobus SOR NB 18 (ev. č. 6966),bus,6966,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20136_17%20PD_17.12.2026.pdf
+2026-12-17,Čtvrtek,141,1,Autobus SOR NB 12 (ev. č. 4073),bus,4073,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20141_1%20PD_17.12.2026.pdf
 2026-12-17,Čtvrtek,15,7,T3 (ev. č. 8308 + 8309),tram,8308 + 8309,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%2015_7%20PD_17.12.2026.pdf
 2026-12-17,Čtvrtek,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-17,Čtvrtek,24,9,Škoda 14T (ev. č. 9170),tram,9170,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%2024_9%20PD_17.12.2026.pdf
 2026-12-17,Čtvrtek,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-17,Čtvrtek,9,40,Škoda 15T (ev. č. 9401),tram,9401,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%209_40%20PD_17.12.2026.pdf
-2026-12-18,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-18,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-18,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
+2026-12-18,Pátek,133,4,Autobus SOR NB 12 (ev. č. 4073),bus,4073,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20133_4%20PD_18.12.2026.pdf
+2026-12-18,Pátek,135,8,Autobus SOR NB 18 (ev. č. 6966),bus,6966,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20135_8%20PD_18.12.2026.pdf
 2026-12-18,Pátek,17,22,Škoda 14T (ev. č. 9170),tram,9170,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%2017_22%20PD_18.12.2026.pdf
 2026-12-18,Pátek,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-18,Pátek,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-18,Pátek,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
 2026-12-18,Pátek,7,13,T3 (ev. č. 8308 + 8309),tram,8308 + 8309,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%207_13%20PD_18.12.2026.pdf
 2026-12-18,Pátek,7,6,Škoda 15T (ev. č. 9401),tram,9401,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%207_6%20PD_18.12.2026.pdf
-2026-12-19,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-19,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle do 13. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-19,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle od 19. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf
+2026-12-19,Sobota,109,2,Autobus SOR NB 12 (ev. č. 4073),bus,4073,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20109_2%20SONE_19.12.2026.pdf
 2026-12-19,Sobota,11,3,T3 (ev. č. 8308 + 8309),tram,8308 + 8309,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%2011_3%20SONE_19.12.2026.pdf
+2026-12-19,Sobota,158,9,Autobus SOR NB 18 (ev. č. 6966),bus,6966,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20158_9%20SONE_19.12.2026.pdf
+2026-12-19,Sobota,16,6,Škoda 15T (ev. č. 9401),tram,9401,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%2016_6%20SONE_19.12.2026.pdf
 2026-12-19,Sobota,23,13,T3 (ev. č. 8083),tram,8083,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_13%20SONE%20od%2029.11.2026.pdf
 2026-12-19,Sobota,3,3,Škoda 14T (ev. č. 9170),tram,9170,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%203_3%20SONE_19.12.2026.pdf
 2026-12-19,Sobota,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20SONE%20od%2029.11.2026.pdf
 2026-12-19,Sobota,42,2,Tatra K2 (ev. č. 7000),tram,7000,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20SONE%20od%2029.%2011.2026.pdf
-2026-12-20,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-20,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle do 13. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-20,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle od 19. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf
+2026-12-20,Neděle,126,3,Autobus SOR NB 12 (ev. č. 4073),bus,4073,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20126_3%20SONE_20.12.2026.pdf
+2026-12-20,Neděle,195,6,Autobus SOR NB 18 (ev. č. 6966),bus,6966,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20195_6%20SONE_20.12.2026.pdf
+2026-12-20,Neděle,21,2,Škoda 15T (ev. č. 9401),tram,9401,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%2021_2%20SONE_20.12.2026.pdf
 2026-12-20,Neděle,23,13,T3 (ev. č. 8083),tram,8083,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_13%20SONE%20od%2029.11.2026.pdf
 2026-12-20,Neděle,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20SONE%20od%2029.11.2026.pdf
 2026-12-20,Neděle,42,2,Tatra K2 (ev. č. 7000),tram,7000,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20SONE%20od%2029.%2011.2026.pdf
 2026-12-20,Neděle,9,3,T3 (ev. č. 8308 + 8309),tram,8308 + 8309,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%209_3%20SONE_20.12.2026.pdf
-2026-12-21,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-21,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-21,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
+2026-12-21,Pondělí,10,9,Škoda 15T (ev. č. 9401),tram,9401,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%2010_9%20PD_21.12.2026.pdf
 2026-12-21,Pondělí,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-21,Pondělí,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-21,Pondělí,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
-2026-12-22,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-22,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-22,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
+2026-12-22,Úterý,16,1,Škoda 15T (ev. č. 9401),tram,9401,,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%2016_1%20PD_22.12.2026.pdf
 2026-12-22,Úterý,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-22,Úterý,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
-2026-12-23,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-23,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-23,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-23,Středa,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-23,Středa,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-23,Středa,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
-2026-12-24,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-24,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-24,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-24,Čtvrtek,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-24,Čtvrtek,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
-2026-12-25,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-25,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-25,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-25,Pátek,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-25,Pátek,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-25,Pátek,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
-2026-12-26,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-26,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle do 13. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-26,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle od 19. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf
 2026-12-26,Sobota,23,13,T3 (ev. č. 8083),tram,8083,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_13%20SONE%20od%2029.11.2026.pdf
 2026-12-26,Sobota,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20SONE%20od%2029.11.2026.pdf
 2026-12-26,Sobota,42,2,Tatra K2 (ev. č. 7000),tram,7000,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20SONE%20od%2029.%2011.2026.pdf
-2026-12-27,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-27,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle do 13. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2026-12-27,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle od 19. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf
 2026-12-27,Neděle,23,13,T3 (ev. č. 8083),tram,8083,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_13%20SONE%20od%2029.11.2026.pdf
 2026-12-27,Neděle,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20SONE%20od%2029.11.2026.pdf
 2026-12-27,Neděle,42,2,Tatra K2 (ev. č. 7000),tram,7000,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20SONE%20od%2029.%2011.2026.pdf
-2026-12-28,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-28,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-28,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-28,Pondělí,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-28,Pondělí,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-28,Pondělí,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
-2026-12-29,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-29,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-29,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-29,Úterý,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-29,Úterý,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
-2026-12-30,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-30,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-30,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-30,Středa,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-30,Středa,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2026-12-30,Středa,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
-2026-12-31,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-31,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2026-12-31,Čtvrtek,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2026-12-31,Čtvrtek,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2026-12-31,Čtvrtek,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
-2027-01-01,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2027-01-01,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2027-01-01,Pátek,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2027-01-01,Pátek,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2027-01-01,Pátek,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2027-01-01,Pátek,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
-2027-01-02,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2027-01-02,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle do 13. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2027-01-02,Sobota,,,Mazací tramvaj,lubricator,,Soboty a neděle od 19. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf
 2027-01-02,Sobota,23,13,T3 (ev. č. 8083),tram,8083,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_13%20SONE%20od%2029.11.2026.pdf
 2027-01-02,Sobota,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20SONE%20od%2029.11.2026.pdf
 2027-01-02,Sobota,42,2,Tatra K2 (ev. č. 7000),tram,7000,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20SONE%20od%2029.%2011.2026.pdf
-2027-01-03,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2027-01-03,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle do 13. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf
+2027-01-03,Neděle,,,Mazací tramvaj,lubricator,,Soboty a neděle od 19. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf
 2027-01-03,Neděle,23,13,T3 (ev. č. 8083),tram,8083,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_13%20SONE%20od%2029.11.2026.pdf
 2027-01-03,Neděle,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20SONE%20od%2029.11.2026.pdf
 2027-01-03,Neděle,42,2,Tatra K2 (ev. č. 7000),tram,7000,Soboty a neděle,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20SONE%20od%2029.%2011.2026.pdf
-2027-01-04,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2027-01-04,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2027-01-04,Pondělí,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2027-01-04,Pondělí,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2027-01-04,Pondělí,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2027-01-04,Pondělí,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf
-2027-01-05,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2027-01-05,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2027-01-05,Úterý,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2027-01-05,Úterý,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2027-01-05,Úterý,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
-2027-01-06,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2027-01-06,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny do 18. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf
+2027-01-06,Středa,,,Mazací tramvaj,lubricator,,Pracovní dny od 21. prosince 2026,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf
 2027-01-06,Středa,23,2,T3 (ev. č. 8083),tram,8083,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3/SE%20T3M%2023_2%20PD%20od%2030.11.2026.pdf
 2027-01-06,Středa,42,3,Historická souprava (ev. č. 2272 + 1419),tram,2272 + 1419,Pracovní dny,https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf
 2027-01-06,Středa,42,2,Tatra K2 (ev. č. 7000),tram,7000,"Pondělí, středa a pátek",https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf

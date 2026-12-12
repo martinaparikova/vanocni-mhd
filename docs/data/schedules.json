@@ -1,25 +1,33 @@
 {
   "source": "https://www.dpp.cz/vanoce",
-  "scraped_at": "2026-12-11T06:13:31+00:00",
+  "scraped_at": "2026-12-12T06:11:49+00:00",
   "season": {
     "start": "2026-11-28",
     "end": "2027-01-06"
   },
   "counts": {
-    "entries": 188,
+    "entries": 244,
     "days": 40,
-    "lines": 21,
+    "lines": 29,
     "vehicles": 10
   },
   "lines": [
     "1",
+    "10",
+    "109",
     "11",
+    "126",
+    "133",
+    "135",
     "136",
     "141",
     "15",
+    "158",
+    "16",
     "17",
     "175",
     "177",
+    "195",
     "200",
     "21",
     "23",
@@ -97,8 +105,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Soboty a neděle",
+      "pattern": "Soboty a neděle do 13. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-11-28",
+      "weekday": "Sobota",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Soboty a neděle od 19. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -145,8 +165,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Soboty a neděle",
+      "pattern": "Soboty a neděle do 13. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-11-29",
+      "weekday": "Neděle",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Soboty a neděle od 19. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -193,8 +225,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-11-30",
+      "weekday": "Pondělí",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -241,8 +285,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-01",
+      "weekday": "Úterý",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -277,8 +333,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-02",
+      "weekday": "Středa",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -325,8 +393,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-03",
+      "weekday": "Čtvrtek",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -361,8 +441,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-04",
+      "weekday": "Pátek",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -409,8 +501,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Soboty a neděle",
+      "pattern": "Soboty a neděle do 13. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-05",
+      "weekday": "Sobota",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Soboty a neděle od 19. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -457,8 +561,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Soboty a neděle",
+      "pattern": "Soboty a neděle do 13. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "Neděle",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Soboty a neděle od 19. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -505,8 +621,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-07",
+      "weekday": "Pondělí",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -553,8 +681,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "Úterý",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -589,8 +729,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "Středa",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -637,44 +789,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
       "date": "2026-12-10",
       "weekday": "Čtvrtek",
-      "vehicle": "Škoda 14T (ev. č. 9170)",
-      "vehicle_type": "tram",
-      "ev_numbers": "9170",
-      "line": "1",
-      "order": "2",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%201_2%20PD_%2010.12.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-10",
-      "weekday": "Čtvrtek",
-      "vehicle": "Autobus SOR NB 12 (ev. č. 4073)",
-      "vehicle_type": "bus",
-      "ev_numbers": "4073",
-      "line": "141",
-      "order": "2",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20141_2%20PD_10.12.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-10",
-      "weekday": "Čtvrtek",
-      "vehicle": "Autobus SOR NB 18 (ev. č. 6966)",
-      "vehicle_type": "bus",
-      "ev_numbers": "6966",
-      "line": "177",
-      "order": "7",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20177_7%20PD_10.12.2026.pdf",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -692,18 +820,6 @@
     {
       "date": "2026-12-10",
       "weekday": "Čtvrtek",
-      "vehicle": "T3 (ev. č. 8308 + 8309)",
-      "vehicle_type": "tram",
-      "ev_numbers": "8308 + 8309",
-      "line": "30",
-      "order": "1",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%2030_1%20PD_10.12.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-10",
-      "weekday": "Čtvrtek",
       "vehicle": "Historická souprava (ev. č. 2272 + 1419)",
       "vehicle_type": "tram",
       "ev_numbers": "2272 + 1419",
@@ -711,30 +827,6 @@
       "order": "3",
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-10",
-      "weekday": "Čtvrtek",
-      "vehicle": "Trolejbus Škoda-Solaris 24M (ev. č. 407)",
-      "vehicle_type": "trolleybus",
-      "ev_numbers": "407",
-      "line": "59",
-      "order": "7",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_7%20PD_10.12.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-10",
-      "weekday": "Čtvrtek",
-      "vehicle": "Škoda 15T (ev. č. 9401)",
-      "vehicle_type": "tram",
-      "ev_numbers": "9401",
-      "line": "9",
-      "order": "32",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%209_32%20PD_10.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -745,8 +837,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "Pátek",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -836,6 +940,18 @@
     {
       "date": "2026-12-11",
       "weekday": "Pátek",
+      "vehicle": "Trolejbus Škoda-Solaris 24M (ev. č. 407)",
+      "vehicle_type": "trolleybus",
+      "ev_numbers": "407",
+      "line": "59",
+      "order": "2",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_2%20PD_11.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "Pátek",
       "vehicle": "T3 (ev. č. 8308 + 8309)",
       "vehicle_type": "tram",
       "ev_numbers": "8308 + 8309",
@@ -853,8 +969,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Soboty a neděle",
+      "pattern": "Soboty a neděle do 13. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-12",
+      "weekday": "Sobota",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Soboty a neděle od 19. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -954,6 +1082,18 @@
       "source": "https://www.dpp.cz/vanoce"
     },
     {
+      "date": "2026-12-12",
+      "weekday": "Sobota",
+      "vehicle": "Trolejbus Škoda-Solaris 24M (ev. č. 407)",
+      "vehicle_type": "trolleybus",
+      "ev_numbers": "407",
+      "line": "59",
+      "order": "2",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_2%20SONE_12.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
       "date": "2026-12-13",
       "weekday": "Neděle",
       "vehicle": "Mazací tramvaj",
@@ -961,8 +1101,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Soboty a neděle",
+      "pattern": "Soboty a neděle do 13. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "Neděle",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Soboty a neděle od 19. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1040,6 +1192,18 @@
     {
       "date": "2026-12-13",
       "weekday": "Neděle",
+      "vehicle": "Trolejbus Škoda-Solaris 24M (ev. č. 407)",
+      "vehicle_type": "trolleybus",
+      "ev_numbers": "407",
+      "line": "59",
+      "order": "7",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_7%20SONE_13.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "Neděle",
       "vehicle": "Škoda 15T (ev. č. 9401)",
       "vehicle_type": "tram",
       "ev_numbers": "9401",
@@ -1057,8 +1221,32 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "Pondělí",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "Pondělí",
+      "vehicle": "Autobus SOR NB 12 (ev. č. 4073)",
+      "vehicle_type": "bus",
+      "ev_numbers": "4073",
+      "line": "109",
+      "order": "9",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20109_9%20PD_14.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1136,6 +1324,18 @@
     {
       "date": "2026-12-14",
       "weekday": "Pondělí",
+      "vehicle": "Trolejbus Škoda-Solaris 24M (ev. č. 407)",
+      "vehicle_type": "trolleybus",
+      "ev_numbers": "407",
+      "line": "59",
+      "order": "9",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_9%20PD_14.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "Pondělí",
       "vehicle": "Škoda 15T (ev. č. 9401)",
       "vehicle_type": "tram",
       "ev_numbers": "9401",
@@ -1153,8 +1353,32 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "Úterý",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "Úterý",
+      "vehicle": "Autobus SOR NB 12 (ev. č. 4073)",
+      "vehicle_type": "bus",
+      "ev_numbers": "4073",
+      "line": "126",
+      "order": "6",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20126_6%20PD_15.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1179,6 +1403,18 @@
       "order": "33",
       "pattern": null,
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%2017_33%20PD_15.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "Úterý",
+      "vehicle": "Autobus SOR NB 18 (ev. č. 6966)",
+      "vehicle_type": "bus",
+      "ev_numbers": "6966",
+      "line": "200",
+      "order": "4",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20200_4%20PD_15.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1225,20 +1461,56 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
       "date": "2026-12-16",
       "weekday": "Středa",
-      "vehicle": "Škoda 15T (ev. č. 9401)",
-      "vehicle_type": "tram",
-      "ev_numbers": "9401",
-      "line": "21",
-      "order": "15",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
       "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%2021_15%20PD_16.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20pouze%2016.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "Středa",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "Středa",
+      "vehicle": "Autobus SOR NB 12 (ev. č. 4073)",
+      "vehicle_type": "bus",
+      "ev_numbers": "4073",
+      "line": "133",
+      "order": "2",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20133_2%20PD_16.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "Středa",
+      "vehicle": "Autobus SOR NB 18 (ev. č. 6966)",
+      "vehicle_type": "bus",
+      "ev_numbers": "6966",
+      "line": "135",
+      "order": "7",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20135_7%20PD_16.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1302,6 +1574,18 @@
       "source": "https://www.dpp.cz/vanoce"
     },
     {
+      "date": "2026-12-16",
+      "weekday": "Středa",
+      "vehicle": "Škoda 15T (ev. č. 9401)",
+      "vehicle_type": "tram",
+      "ev_numbers": "9401",
+      "line": "9",
+      "order": "1",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%209_1%20PD_16.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
       "date": "2026-12-17",
       "weekday": "Čtvrtek",
       "vehicle": "Mazací tramvaj",
@@ -1309,8 +1593,44 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "Čtvrtek",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "Čtvrtek",
+      "vehicle": "Autobus SOR NB 18 (ev. č. 6966)",
+      "vehicle_type": "bus",
+      "ev_numbers": "6966",
+      "line": "136",
+      "order": "17",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20136_17%20PD_17.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "Čtvrtek",
+      "vehicle": "Autobus SOR NB 12 (ev. č. 4073)",
+      "vehicle_type": "bus",
+      "ev_numbers": "4073",
+      "line": "141",
+      "order": "1",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20141_1%20PD_17.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1381,8 +1701,44 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "Pátek",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "Pátek",
+      "vehicle": "Autobus SOR NB 12 (ev. č. 4073)",
+      "vehicle_type": "bus",
+      "ev_numbers": "4073",
+      "line": "133",
+      "order": "4",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20133_4%20PD_18.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "Pátek",
+      "vehicle": "Autobus SOR NB 18 (ev. č. 6966)",
+      "vehicle_type": "bus",
+      "ev_numbers": "6966",
+      "line": "135",
+      "order": "8",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20135_8%20PD_18.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1465,8 +1821,32 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Soboty a neděle",
+      "pattern": "Soboty a neděle do 13. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-19",
+      "weekday": "Sobota",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Soboty a neděle od 19. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-19",
+      "weekday": "Sobota",
+      "vehicle": "Autobus SOR NB 12 (ev. č. 4073)",
+      "vehicle_type": "bus",
+      "ev_numbers": "4073",
+      "line": "109",
+      "order": "2",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20109_2%20SONE_19.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1479,6 +1859,30 @@
       "order": "3",
       "pattern": null,
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%2011_3%20SONE_19.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-19",
+      "weekday": "Sobota",
+      "vehicle": "Autobus SOR NB 18 (ev. č. 6966)",
+      "vehicle_type": "bus",
+      "ev_numbers": "6966",
+      "line": "158",
+      "order": "9",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20158_9%20SONE_19.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-19",
+      "weekday": "Sobota",
+      "vehicle": "Škoda 15T (ev. č. 9401)",
+      "vehicle_type": "tram",
+      "ev_numbers": "9401",
+      "line": "16",
+      "order": "6",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%2016_6%20SONE_19.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1537,8 +1941,56 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Soboty a neděle",
+      "pattern": "Soboty a neděle do 13. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-20",
+      "weekday": "Neděle",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Soboty a neděle od 19. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-20",
+      "weekday": "Neděle",
+      "vehicle": "Autobus SOR NB 12 (ev. č. 4073)",
+      "vehicle_type": "bus",
+      "ev_numbers": "4073",
+      "line": "126",
+      "order": "3",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20126_3%20SONE_20.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-20",
+      "weekday": "Neděle",
+      "vehicle": "Autobus SOR NB 18 (ev. č. 6966)",
+      "vehicle_type": "bus",
+      "ev_numbers": "6966",
+      "line": "195",
+      "order": "6",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20195_6%20SONE_20.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-20",
+      "weekday": "Neděle",
+      "vehicle": "Škoda 15T (ev. č. 9401)",
+      "vehicle_type": "tram",
+      "ev_numbers": "9401",
+      "line": "21",
+      "order": "2",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%2021_2%20SONE_20.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1597,8 +2049,32 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-21",
+      "weekday": "Pondělí",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-21",
+      "weekday": "Pondělí",
+      "vehicle": "Škoda 15T (ev. č. 9401)",
+      "vehicle_type": "tram",
+      "ev_numbers": "9401",
+      "line": "10",
+      "order": "9",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%2010_9%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1645,8 +2121,32 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "Úterý",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "Úterý",
+      "vehicle": "Škoda 15T (ev. č. 9401)",
+      "vehicle_type": "tram",
+      "ev_numbers": "9401",
+      "line": "16",
+      "order": "1",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%2016_1%20PD_22.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1681,8 +2181,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "Středa",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1729,8 +2241,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-24",
+      "weekday": "Čtvrtek",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1765,8 +2289,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "Pátek",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1813,8 +2349,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Soboty a neděle",
+      "pattern": "Soboty a neděle do 13. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-26",
+      "weekday": "Sobota",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Soboty a neděle od 19. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1861,8 +2409,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Soboty a neděle",
+      "pattern": "Soboty a neděle do 13. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-27",
+      "weekday": "Neděle",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Soboty a neděle od 19. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1909,8 +2469,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-28",
+      "weekday": "Pondělí",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1957,8 +2529,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-29",
+      "weekday": "Úterý",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1993,8 +2577,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-30",
+      "weekday": "Středa",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -2041,8 +2637,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "Čtvrtek",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -2077,8 +2685,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2027-01-01",
+      "weekday": "Pátek",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -2125,8 +2745,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Soboty a neděle",
+      "pattern": "Soboty a neděle do 13. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "Sobota",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Soboty a neděle od 19. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -2173,8 +2805,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Soboty a neděle",
+      "pattern": "Soboty a neděle do 13. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SO%2BNE%20od%2029.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2027-01-03",
+      "weekday": "Neděle",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Soboty a neděle od 19. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20SONE_19.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -2221,8 +2865,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "Pondělí",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -2269,8 +2925,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "Úterý",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -2305,8 +2973,20 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": "Pracovní dny",
+      "pattern": "Pracovní dny do 18. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "Středa",
+      "vehicle": "Mazací tramvaj",
+      "vehicle_type": "lubricator",
+      "ev_numbers": null,
+      "line": null,
+      "order": null,
+      "pattern": "Pracovní dny od 21. prosince 2026",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
