@@ -1,14 +1,14 @@
 {
   "source": "https://www.dpp.cz/vanoce",
-  "scraped_at": "2026-12-15T06:13:21+00:00",
+  "scraped_at": "2026-12-16T06:09:47+00:00",
   "season": {
     "start": "2026-11-28",
     "end": "2027-01-06"
   },
   "counts": {
-    "entries": 211,
+    "entries": 212,
     "days": 40,
-    "lines": 24,
+    "lines": 23,
     "vehicles": 10
   },
   "lines": [
@@ -25,7 +25,6 @@
     "16",
     "17",
     "195",
-    "200",
     "21",
     "23",
     "24",
@@ -1019,54 +1018,6 @@
     {
       "date": "2026-12-15",
       "weekday": "Úterý",
-      "vehicle": "Autobus SOR NB 12 (ev. č. 4073)",
-      "vehicle_type": "bus",
-      "ev_numbers": "4073",
-      "line": "126",
-      "order": "6",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_12/HO%20126_6%20PD_15.12.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-15",
-      "weekday": "Úterý",
-      "vehicle": "Škoda 15T (ev. č. 9401)",
-      "vehicle_type": "tram",
-      "ev_numbers": "9401",
-      "line": "15",
-      "order": "1",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%2015_1%20PD_15.12.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-15",
-      "weekday": "Úterý",
-      "vehicle": "Škoda 14T (ev. č. 9170)",
-      "vehicle_type": "tram",
-      "ev_numbers": "9170",
-      "line": "17",
-      "order": "33",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%2017_33%20PD_15.12.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-15",
-      "weekday": "Úterý",
-      "vehicle": "Autobus SOR NB 18 (ev. č. 6966)",
-      "vehicle_type": "bus",
-      "ev_numbers": "6966",
-      "line": "200",
-      "order": "4",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20200_4%20PD_15.12.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-15",
-      "weekday": "Úterý",
       "vehicle": "T3 (ev. č. 8083)",
       "vehicle_type": "tram",
       "ev_numbers": "8083",
@@ -1086,30 +1037,6 @@
       "order": "3",
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-15",
-      "weekday": "Úterý",
-      "vehicle": "Trolejbus Škoda-Solaris 24M (ev. č. 407)",
-      "vehicle_type": "trolleybus",
-      "ev_numbers": "407",
-      "line": "59",
-      "order": "2",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_2%20PD_15.12.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-15",
-      "weekday": "Úterý",
-      "vehicle": "T3 (ev. č. 8308 + 8309)",
-      "vehicle_type": "tram",
-      "ev_numbers": "8308 + 8309",
-      "line": "7",
-      "order": "4",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%207_4%20PD_15.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1761,6 +1688,18 @@
       "source": "https://www.dpp.cz/vanoce"
     },
     {
+      "date": "2026-12-21",
+      "weekday": "Pondělí",
+      "vehicle": "T3 (ev. č. 8308 + 8309)",
+      "vehicle_type": "tram",
+      "ev_numbers": "8308 + 8309",
+      "line": "9",
+      "order": "15",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%209_15%20PD_21.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
       "date": "2026-12-22",
       "weekday": "Úterý",
       "vehicle": "Mazací tramvaj",
@@ -1782,6 +1721,18 @@
       "order": null,
       "pattern": "Pracovní dny od 21. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "Úterý",
+      "vehicle": "T3 (ev. č. 8308 + 8309)",
+      "vehicle_type": "tram",
+      "ev_numbers": "8308 + 8309",
+      "line": "15",
+      "order": "13",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%2015_13%20PD_22.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1881,6 +1832,18 @@
       "source": "https://www.dpp.cz/vanoce"
     },
     {
+      "date": "2026-12-23",
+      "weekday": "Středa",
+      "vehicle": "T3 (ev. č. 8308 + 8309)",
+      "vehicle_type": "tram",
+      "ev_numbers": "8308 + 8309",
+      "line": "9",
+      "order": "11",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%209_11%20PD_23.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
       "date": "2026-12-24",
       "weekday": "Čtvrtek",
       "vehicle": "Mazací tramvaj",
@@ -1926,6 +1889,18 @@
       "order": "3",
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-24",
+      "weekday": "Čtvrtek",
+      "vehicle": "T3 (ev. č. 8308 + 8309)",
+      "vehicle_type": "tram",
+      "ev_numbers": "8308 + 8309",
+      "line": "9",
+      "order": "4",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%209_4%20SO_24.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1989,6 +1964,18 @@
       "source": "https://www.dpp.cz/vanoce"
     },
     {
+      "date": "2026-12-25",
+      "weekday": "Pátek",
+      "vehicle": "T3 (ev. č. 8308 + 8309)",
+      "vehicle_type": "tram",
+      "ev_numbers": "8308 + 8309",
+      "line": "9",
+      "order": "4",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%209_4%20NE_25.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
       "date": "2026-12-26",
       "weekday": "Sobota",
       "vehicle": "Mazací tramvaj",
@@ -2037,6 +2024,18 @@
       "source": "https://www.dpp.cz/vanoce"
     },
     {
+      "date": "2026-12-26",
+      "weekday": "Sobota",
+      "vehicle": "T3 (ev. č. 8308 + 8309)",
+      "vehicle_type": "tram",
+      "ev_numbers": "8308 + 8309",
+      "line": "9",
+      "order": "4",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%209_4%20NE_26.12.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
       "date": "2026-12-27",
       "weekday": "Neděle",
       "vehicle": "Mazací tramvaj",
@@ -2082,6 +2081,18 @@
       "order": "2",
       "pattern": "Soboty a neděle",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20SONE%20od%2029.%2011.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2026-12-27",
+      "weekday": "Neděle",
+      "vehicle": "T3 (ev. č. 8308 + 8309)",
+      "vehicle_type": "tram",
+      "ev_numbers": "8308 + 8309",
+      "line": "9",
+      "order": "4",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%209_4%20NE_27.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
