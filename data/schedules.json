@@ -1,15 +1,15 @@
 {
   "source": "https://www.dpp.cz/vanoce",
-  "scraped_at": "2026-12-18T06:09:33+00:00",
+  "scraped_at": "2026-12-19T06:09:23+00:00",
   "season": {
     "start": "2026-11-28",
     "end": "2027-01-06"
   },
   "counts": {
-    "entries": 267,
+    "entries": 260,
     "days": 40,
-    "lines": 26,
-    "vehicles": 9
+    "lines": 25,
+    "vehicles": 8
   },
   "lines": [
     "1",
@@ -35,7 +35,6 @@
     "250",
     "3",
     "42",
-    "59",
     "7",
     "9"
   ],
@@ -88,7 +87,6 @@
     "T3 (ev. č. 8083)",
     "T3 (ev. č. 8308 + 8309)",
     "Tatra K2 (ev. č. 7000)",
-    "Trolejbus Škoda-Solaris 24M (ev. č. 407)",
     "Škoda 14T (ev. č. 9170)",
     "Škoda 15T (ev. č. 9401)"
   ],
@@ -1277,18 +1275,6 @@
       "ev_numbers": null,
       "line": null,
       "order": null,
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20pouze%2016.12.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-16",
-      "weekday": "Středa",
-      "vehicle": "Mazací tramvaj",
-      "vehicle_type": "lubricator",
-      "ev_numbers": null,
-      "line": null,
-      "order": null,
       "pattern": "Pracovní dny od 21. prosince 2026",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_21.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
@@ -1380,30 +1366,6 @@
     {
       "date": "2026-12-17",
       "weekday": "Čtvrtek",
-      "vehicle": "Autobus SOR NB 18 (ev. č. 6966)",
-      "vehicle_type": "bus",
-      "ev_numbers": "6966",
-      "line": "136",
-      "order": "17",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/NB_18/KL%20136_17%20PD_17.12.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-17",
-      "weekday": "Čtvrtek",
-      "vehicle": "T3 (ev. č. 8308 + 8309)",
-      "vehicle_type": "tram",
-      "ev_numbers": "8308 + 8309",
-      "line": "15",
-      "order": "7",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/T3_souprava/%C5%BDI%2015_7%20PD_17.12.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-17",
-      "weekday": "Čtvrtek",
       "vehicle": "T3 (ev. č. 8083)",
       "vehicle_type": "tram",
       "ev_numbers": "8083",
@@ -1416,18 +1378,6 @@
     {
       "date": "2026-12-17",
       "weekday": "Čtvrtek",
-      "vehicle": "Škoda 14T (ev. č. 9170)",
-      "vehicle_type": "tram",
-      "ev_numbers": "9170",
-      "line": "24",
-      "order": "9",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/14T/KO%2024_9%20PD_17.12.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-17",
-      "weekday": "Čtvrtek",
       "vehicle": "Historická souprava (ev. č. 2272 + 1419)",
       "vehicle_type": "tram",
       "ev_numbers": "2272 + 1419",
@@ -1435,30 +1385,6 @@
       "order": "3",
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-17",
-      "weekday": "Čtvrtek",
-      "vehicle": "Trolejbus Škoda-Solaris 24M (ev. č. 407)",
-      "vehicle_type": "trolleybus",
-      "ev_numbers": "407",
-      "line": "59",
-      "order": "11",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_11%20PD_17.12.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-17",
-      "weekday": "Čtvrtek",
-      "vehicle": "Škoda 15T (ev. č. 9401)",
-      "vehicle_type": "tram",
-      "ev_numbers": "9401",
-      "line": "9",
-      "order": "40",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%209_40%20PD_17.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1555,18 +1481,6 @@
       "order": "2",
       "pattern": "Pondělí, středa a pátek",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-18",
-      "weekday": "Pátek",
-      "vehicle": "Trolejbus Škoda-Solaris 24M (ev. č. 407)",
-      "vehicle_type": "trolleybus",
-      "ev_numbers": "407",
-      "line": "59",
-      "order": "11",
-      "pattern": null,
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_11%20PD_18.12.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
