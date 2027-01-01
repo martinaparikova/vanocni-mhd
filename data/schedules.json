@@ -1,12 +1,12 @@
 {
   "source": "https://www.dpp.cz/vanoce",
-  "scraped_at": "2026-12-31T06:10:14+00:00",
+  "scraped_at": "2027-01-01T06:10:30+00:00",
   "season": {
     "start": "2026-11-28",
     "end": "2027-01-06"
   },
   "counts": {
-    "entries": 178,
+    "entries": 164,
     "days": 40,
     "lines": 21,
     "vehicles": 9
@@ -193,7 +193,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -221,18 +221,6 @@
       "source": "https://www.dpp.cz/vanoce"
     },
     {
-      "date": "2026-11-30",
-      "weekday": "Pondělí",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
       "date": "2026-12-01",
       "weekday": "Úterý",
       "vehicle": "Mazací tramvaj",
@@ -241,7 +229,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -277,7 +265,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -305,18 +293,6 @@
       "source": "https://www.dpp.cz/vanoce"
     },
     {
-      "date": "2026-12-02",
-      "weekday": "Středa",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
       "date": "2026-12-03",
       "weekday": "Čtvrtek",
       "vehicle": "Mazací tramvaj",
@@ -325,7 +301,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -361,7 +337,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -386,18 +362,6 @@
       "order": "3",
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-04",
-      "weekday": "Pátek",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -505,7 +469,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -530,18 +494,6 @@
       "order": "3",
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-07",
-      "weekday": "Pondělí",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -553,7 +505,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -589,7 +541,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -617,18 +569,6 @@
       "source": "https://www.dpp.cz/vanoce"
     },
     {
-      "date": "2026-12-09",
-      "weekday": "Středa",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
       "date": "2026-12-10",
       "weekday": "Čtvrtek",
       "vehicle": "Mazací tramvaj",
@@ -637,7 +577,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -673,7 +613,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -698,18 +638,6 @@
       "order": "3",
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-11",
-      "weekday": "Pátek",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -817,7 +745,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -842,18 +770,6 @@
       "order": "3",
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-14",
-      "weekday": "Pondělí",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -865,7 +781,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -901,7 +817,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -929,18 +845,6 @@
       "source": "https://www.dpp.cz/vanoce"
     },
     {
-      "date": "2026-12-16",
-      "weekday": "Středa",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
       "date": "2026-12-17",
       "weekday": "Čtvrtek",
       "vehicle": "Mazací tramvaj",
@@ -949,7 +853,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -985,7 +889,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1010,18 +914,6 @@
       "order": "3",
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-18",
-      "weekday": "Pátek",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1129,7 +1021,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1154,18 +1046,6 @@
       "order": "3",
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-21",
-      "weekday": "Pondělí",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1177,7 +1057,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1213,7 +1093,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1241,18 +1121,6 @@
       "source": "https://www.dpp.cz/vanoce"
     },
     {
-      "date": "2026-12-23",
-      "weekday": "Středa",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
       "date": "2026-12-24",
       "weekday": "Čtvrtek",
       "vehicle": "Mazací tramvaj",
@@ -1261,7 +1129,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1297,7 +1165,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1322,18 +1190,6 @@
       "order": "3",
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-25",
-      "weekday": "Pátek",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1441,7 +1297,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1469,18 +1325,6 @@
       "source": "https://www.dpp.cz/vanoce"
     },
     {
-      "date": "2026-12-28",
-      "weekday": "Pondělí",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
       "date": "2026-12-29",
       "weekday": "Úterý",
       "vehicle": "Mazací tramvaj",
@@ -1489,7 +1333,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1525,7 +1369,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1550,18 +1394,6 @@
       "order": "3",
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2026-12-30",
-      "weekday": "Středa",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1573,7 +1405,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1669,7 +1501,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1730,18 +1562,6 @@
       "order": "3",
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2027-01-01",
-      "weekday": "Pátek",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1838,6 +1658,18 @@
       "order": "2",
       "pattern": "Soboty a neděle",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20SONE%20od%2029.%2011.2026.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "Sobota",
+      "vehicle": "Trolejbus Škoda-Solaris 24M (ev. č. 407)",
+      "vehicle_type": "trolleybus",
+      "ev_numbers": "407",
+      "line": "59",
+      "order": "4",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_4%20SONE_2.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -1951,6 +1783,18 @@
     {
       "date": "2027-01-03",
       "weekday": "Neděle",
+      "vehicle": "Trolejbus Škoda-Solaris 24M (ev. č. 407)",
+      "vehicle_type": "trolleybus",
+      "ev_numbers": "407",
+      "line": "59",
+      "order": "4",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_4%20SONE_3.1.2027.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2027-01-03",
+      "weekday": "Neděle",
       "vehicle": "T3 (ev. č. 8308 + 8309)",
       "vehicle_type": "tram",
       "ev_numbers": "8308 + 8309",
@@ -1969,7 +1813,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -2035,18 +1879,6 @@
     {
       "date": "2027-01-04",
       "weekday": "Pondělí",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2027-01-04",
-      "weekday": "Pondělí",
       "vehicle": "Škoda 15T (ev. č. 9401)",
       "vehicle_type": "tram",
       "ev_numbers": "9401",
@@ -2054,6 +1886,18 @@
       "order": "5",
       "pattern": null,
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/15T/MO%205_5%20PD_4.1.2027.pdf",
+      "source": "https://www.dpp.cz/vanoce"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "Pondělí",
+      "vehicle": "Trolejbus Škoda-Solaris 24M (ev. č. 407)",
+      "vehicle_type": "trolleybus",
+      "ev_numbers": "407",
+      "line": "59",
+      "order": "4",
+      "pattern": null,
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Trolejbus/%C5%98E%2059_4%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -2065,7 +1909,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -2149,7 +1993,7 @@
       "line": null,
       "order": null,
       "pattern": "Pracovní dny",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_23.12.2026.pdf",
+      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/Mazacka/maza%C4%8Dka%20PD_4.1.2027.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
@@ -2198,18 +2042,6 @@
       "order": "3",
       "pattern": "Pracovní dny",
       "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/hist_souprava/SE%20MV_42_3%20PD%20od%2030.11.2026.pdf",
-      "source": "https://www.dpp.cz/vanoce"
-    },
-    {
-      "date": "2027-01-06",
-      "weekday": "Středa",
-      "vehicle": "Tatra K2 (ev. č. 7000)",
-      "vehicle_type": "tram",
-      "ev_numbers": "7000",
-      "line": "42",
-      "order": "2",
-      "pattern": "Pondělí, středa a pátek",
-      "schedule_pdf": "https://www.dpp.cz/cs/data/Aktuality/Vanocni_flotila_2026/K2/SE%20K2%2BT1%2042_2%20PD%20od%2030.%2011.2026.pdf",
       "source": "https://www.dpp.cz/vanoce"
     },
     {
